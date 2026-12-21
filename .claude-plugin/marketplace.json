@@ -1,16 +1,36 @@
 {
   "name": "unslop-indonesia",
-  "owner": { "name": "bennyvanhendry" },
-  "metadata": { "description": "Skill menulis bahasa Indonesia yang alami untuk AI agent." },
+  "owner": {
+    "name": "bennyvanhendry"
+  },
+  "metadata": {
+    "description": "Skill menulis bahasa Indonesia yang alami untuk AI agent."
+  },
   "plugins": [
     {
       "name": "unslop-kalimat-bahasa-indonesia",
       "source": "./",
       "description": "Panduan menulis dan menyunting bahasa Indonesia yang lazim, alami, tidak terasa terjemahan, dan tidak slop.",
       "version": "1.0.0",
-      "author": { "name": "bennyvanhendry" },
+      "author": {
+        "name": "bennyvanhendry"
+      },
       "license": "MIT",
-      "category": "writing"
+      "category": "writing",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "homepage": "https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia",
+      "repository": "https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia",
+      "keywords": [
+        "bahasa-indonesia",
+        "indonesian",
+        "writing",
+        "unslop",
+        "humanizer",
+        "copywriting"
+      ]
     }
   ]
 }
