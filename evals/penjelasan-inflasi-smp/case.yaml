@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: penjelasan-inflasi-smp
+expected_outcome: |
+  Penjelasan 120 sampai 150 kata yang bisa dipahami anak SMP.

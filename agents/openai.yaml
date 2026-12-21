@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop Kalimat Bahasa Indonesia"
+  short_description: "Menulis dan menyunting bahasa Indonesia yang lazim, alami, dan tidak slop"
+  default_prompt: "Gunakan $unslop-kalimat-bahasa-indonesia untuk menulis atau menyunting teks ini supaya terdengar ditulis orang Indonesia. Pertahankan faktanya, dan berikan teks siap pakai."

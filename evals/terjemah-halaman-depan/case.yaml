@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: terjemah-halaman-depan
+expected_outcome: |
+  Teks pemasaran yang terasa ditulis langsung dalam bahasa Indonesia, dengan semua isi asalnya.

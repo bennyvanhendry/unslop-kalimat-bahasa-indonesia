@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pengumuman-air-rt
+expected_outcome: |
+  Pengumuman singkat untuk grup WhatsApp dengan semua fakta dan tanpa tambahan.

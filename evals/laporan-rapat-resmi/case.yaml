@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: laporan-rapat-resmi
+expected_outcome: |
+  Satu paragraf resmi dengan status setiap butir tetap sama.

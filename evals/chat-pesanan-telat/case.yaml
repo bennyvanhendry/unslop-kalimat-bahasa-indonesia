@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: chat-pesanan-telat
+expected_outcome: |
+  Pesan WhatsApp permintaan maaf yang hangat, singkat, dan tidak menjanjikan hal baru.

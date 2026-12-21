@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pembuka-artikel-olahraga
+expected_outcome: |
+  Pembuka 100 sampai 130 kata yang santai tapi rapi, masuk ke isi tanpa kalimat pengumuman.
