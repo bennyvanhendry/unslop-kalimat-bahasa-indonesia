@@ -1,102 +1,127 @@
-# Unslop Kalimat Bahasa Indonesia
+# UKBI · Unslop Kalimat Bahasa Indonesia
 
-Skill untuk AI agent supaya tulisannya dalam bahasa Indonesia terdengar seperti ditulis orang Indonesia: katanya lazim, kalimatnya mudah dipahami, tidak terasa terjemahan, dan tidak slop.
+UKBI membantu menulis dan menyunting bahasa Indonesia yang lazim dipakai pembaca. Pakai `/UKBI` untuk memilih panduan secara otomatis atau panggil salah satu dari 13 skill khusus. Setiap skill memeriksa tujuan pengguna, konteks proyek, dan batas revisi sebelum mengubah tulisan.
 
 [![Bintang](https://img.shields.io/github/stars/bennyvanhendry/unslop-kalimat-bahasa-indonesia?style=flat&label=bintang)](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/stargazers)
 [![Rilis](https://img.shields.io/github/v/release/bennyvanhendry/unslop-kalimat-bahasa-indonesia?label=rilis)](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/releases/latest)
 [![Lisensi](https://img.shields.io/badge/lisensi-MIT-blue)](LICENSE)
 
-> **Gaya AI yang sering muncul**
->
-> Memilih sepatu lari bukan sekadar soal gaya, tetapi soal kenyamanan, keamanan, dan performa. Di artikel ini, kita akan membahas tuntas cara menemukan yang tepat untuk Anda.
->
-> **Yang dituju skill ini**
->
-> Sepatu lari sebaiknya dicoba sore hari. Kaki biasanya sedikit membesar sesudah dipakai seharian, jadi ukurannya tidak kesempitan waktu dibawa lari.
+[Daftar perintah](#daftar-perintah) · [Cara memasang](#cara-memasang) · [Cara kerja](#cara-kerja) · [Pengujian](#pengujian) · [Isi repo](#isi-repo)
 
-[Pasang](#cara-memasang) · [Pakai](#cara-memakai) · [Hasil uji](#hasil-uji) · [Isi repo](#isi-repo)
+## Daftar perintah
 
-## Latar belakang
+Nama di kolom kiri bisa diketik di Claude Code. Di Codex, pilih lewat `/skills` atau ganti garis miring dengan `$`, misalnya `$UKBI-promosi`.
 
-AI sekarang jarang salah eja dalam bahasa Indonesia, tetapi tulisannya masih sering terasa asing. Susunannya mengikuti kebiasaan tulisan Inggris, lalu diisi kata Indonesia. Kalimatnya benar, hanya saja tidak akan diucapkan siapa pun.
-
-Menyuruh AI memakai bahasa baku belum menyelesaikan masalah, karena tidak semua kata baku lazim dipakai. *Mangkus* itu baku, tetapi sehari-hari orang bilang *efektif*. *Surel* juga baku, tetapi yang ditanyakan orang adalah alamat *email*.
-
-Skill ini dibuat supaya agent bisa membedakan keduanya. Bahannya kaidah Badan Bahasa, penelitian tentang bahasa Indonesia sehari-hari, dan hitungan kata dari percakapan, berita, dan web.
-
-## Manfaatnya
-
-- **Kata yang dipilih dikenal pembaca.** Ada data frekuensi 34 ribu kata, jadi agent bisa mengecek kelaziman tanpa menebak.
-- **Kalimatnya tidak terasa terjemahan.** Agent diminta membayangkan cara orang mengucapkannya dulu, baru menulis.
-- **Faktanya dijaga.** Agent diminta tidak menambah atau mengubah angka, kutipan, janji, dan sebab, lalu mencocokkannya lagi dengan bahan.
-- **Pola slop dikenali dari data.** Cirinya dihitung dari 3.000 pasang tulisan manusia dan ChatGPT.
-- **Bisa untuk banyak jenis tulisan.** Judul, hook, caption, artikel, chat pelanggan, email, pengumuman, iklan, teks aplikasi, naskah suara, laporan, sampai terjemahan.
-
-## Kalau terbantu, beri bintang
-
-Klik **Star** di kanan atas halaman ini. Bintang membuat repo ini lebih mudah ditemukan orang lain yang mencari hal yang sama.
-
-## Cara memasang
-
-Pilih satu sesuai aplikasi yang kamu pakai, lalu mulai sesi atau chat baru.
-
-### Claude Code
-
-Ketik ini di Claude Code versi 2.1.275 ke atas:
-
-```text
-/plugin install unslop-kalimat-bahasa-indonesia --marketplace bennyvanhendry/unslop-kalimat-bahasa-indonesia
-```
-
-Untuk versi yang lebih lama:
-
-```text
-/plugin marketplace add bennyvanhendry/unslop-kalimat-bahasa-indonesia
-/plugin install unslop-kalimat-bahasa-indonesia@unslop-indonesia
-```
-
-### Codex, Cursor, dan agent lain
-
-Perlu [Node.js](https://nodejs.org). Perintah ini akan menanyakan agent mana yang mau dipasangi:
-
-```sh
-npx skills add bennyvanhendry/unslop-kalimat-bahasa-indonesia -g
-```
-
-Daftar agent yang didukung ada di [vercel-labs/skills](https://github.com/vercel-labs/skills).
-
-### Aplikasi Claude di web dan desktop
-
-1. Unduh [unslop-kalimat-bahasa-indonesia.zip](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/releases/latest/download/unslop-kalimat-bahasa-indonesia.zip). Jangan pakai tombol "Download ZIP" bawaan GitHub, karena nama foldernya berbeda.
-2. Di pengaturan Claude, pastikan **Code execution and file creation** aktif.
-3. Buka [claude.ai/plugins](https://claude.ai/plugins), klik **Add**, pilih **Upload plugin**, lalu pilih zip tadi. Kalau di menu samping masih ada **Customize**, jalurnya **Customize > Skills > + > Create skill > Upload a skill**.
-
-### ChatGPT, Gemini, dan AI lain
-
-Unduh [unslop-kalimat-bahasa-indonesia.md](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/releases/latest/download/unslop-kalimat-bahasa-indonesia.md). Semua panduannya sudah digabung di berkas itu. Lampirkan ke chat atau proyek, lalu minta AI mengikutinya setiap kali menulis bahasa Indonesia. Alat pengecek katanya tidak ikut.
-
-### Manual
-
-```sh
-git clone https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia.git ~/.claude/skills/unslop-kalimat-bahasa-indonesia
-```
-
-Untuk agent lain, ganti `~/.claude/skills` dengan folder skill agent itu. Kalau mau memperbarui, jalankan `git pull` di foldernya.
+| Perintah | Kapan dipakai |
+| --- | --- |
+| [`/UKBI`](SKILL.md) | Pilih panduan dari tujuan pengguna atau buat beberapa bentuk tulisan dari bahan yang sama. |
+| [`/UKBI-artikel`](skills/UKBI-artikel/SKILL.md) | Susun penjelasan, opini, blog, judul, atau pembuka dari pertanyaan pembaca. |
+| [`/UKBI-berita`](skills/UKBI-berita/SKILL.md) | Tulis berita dengan menjaga sumber, kutipan, kronologi, dan status peristiwa. |
+| [`/UKBI-ui`](skills/UKBI-ui/SKILL.md) | Cocokkan kalimat tombol, pesan kesalahan, dan notifikasi dengan keadaan layar. Pertahankan kunci dan variabel JSON. |
+| [`/UKBI-panduan`](skills/UKBI-panduan/SKILL.md) | Susun tutorial, SOP, atau bantuan saat pengguna menemui kendala. |
+| [`/UKBI-vo`](skills/UKBI-vo/SKILL.md) | Sesuaikan voice over dan dubbing dengan waktu, penutur, dan cara pengucapan. |
+| [`/UKBI-video`](skills/UKBI-video/SKILL.md) | Buat hook atau susun urutan gambar, narasi, dan teks layar. |
+| [`/UKBI-promosi`](skills/UKBI-promosi/SKILL.md) | Sesuaikan penawaran, iklan, atau halaman produk dengan calon pembeli dan syarat promo. |
+| [`/UKBI-analisis`](skills/UKBI-analisis/SKILL.md) | Cari penyebab kalimat terasa janggal, bandingkan versi, dan jelaskan dampaknya bagi pembaca. |
+| [`/UKBI-sunting`](skills/UKBI-sunting/SKILL.md) | Rapikan, ringkas, atau terjemahkan teks umum sesuai batas perubahan. |
+| [`/UKBI-caption`](skills/UKBI-caption/SKILL.md) | Lengkapi foto, dokumentasi, dan unggahan komunitas. |
+| [`/UKBI-pesan`](skills/UKBI-pesan/SKILL.md) | Balas chat dan keluhan, tulis email, surat, atau pengumuman. |
+| [`/UKBI-laporan`](skills/UKBI-laporan/SKILL.md) | Bedakan hasil, usulan, keputusan, dan penugasan dalam laporan atau notulen. |
+| [`/UKBI-materi`](skills/UKBI-materi/SKILL.md) | Sesuaikan pelajaran, soal, dan pembahasan dengan tingkat pemahaman peserta. |
 
 ## Cara memakai
 
-Skill ini biasanya terpanggil sendiri saat agent menulis teks Indonesia. Bisa juga diminta langsung:
+Sebutkan proyek atau berkas bila belum jelas dari percakapan. Sertakan batasan yang penting, misalnya bagian yang boleh berubah, nama tombol, atau durasi.
 
 ```text
-Pakai skill unslop bahasa Indonesia. Buatkan 5 judul untuk artikel ini.
-Unslop paragraf ini, faktanya jangan diubah.
+/UKBI Perbaiki halaman pendaftaran proyek Ruang Warga. Pertahankan istilah yang dipakai di formulir.
+
+/UKBI-analisis Bandingkan dua versi pesan ini dengan alur pembatalan di aplikasi. Jangan ubah berkas dulu.
+
+/UKBI-promosi Buat caption untuk toko roti kami. Satu kotak isi 6 roti seharga Rp36.000. Gratis ongkir ke Kelurahan Melati sampai Minggu untuk pembelian minimal 2 kotak.
+
+/UKBI-vo Ubah pengumuman ini jadi narasi sekitar 20 detik. Pertahankan jadwal dan syaratnya.
 ```
 
-Hasilnya lebih pas kalau kamu menyebutkan pembacanya, tempat tulisannya muncul, dan bagian yang tidak boleh berubah.
+## Cara kerja
 
-## Hasil uji
+1. **Kenali tujuan.** Bedakan permintaan untuk menulis, menilai, menerjemahkan, atau merevisi bagian tertentu.
+2. **Pastikan proyeknya.** Gunakan proyek yang ditunjuk pengguna. Baca petunjuk proyek, teks sekitarnya, dan contoh yang relevan bila tersedia. Jika ada dua kemungkinan proyek, tanyakan dahulu. Teks lepas bisa langsung dikerjakan.
+3. **Pilih panduan sesuai hasil akhir.** Berita yang diubah menjadi narasi mengikuti panduan suara. Sumber dan tingkat kepastian beritanya tetap dijaga.
+4. **Periksa maknanya.** Bandingkan apa yang mungkin dipahami pembaca dengan tujuan pengguna. Pertahankan kalimat yang sudah tepat. Untuk audit, jelaskan masalah dan bukti yang mendasari penilaian.
+5. **Cek hasil sesuai tempatnya.** Baca tombol bersama pesan di layar, cocokkan waktu dialog, atau periksa syarat penawaran. Ikuti format yang diminta.
 
-Diuji pada Desember 2026 dengan 12 soal yang tidak dipakai sebagai contoh di skill ini. Tiga juri AI memberi nilai 1 sampai 5 tanpa tahu tulisan mana yang memakai skill.
+### Satu situasi, beberapa hasil
+
+Dalam sebuah aplikasi, pengguna bisa mengajukan jadwal pemakaian ruangan. Pengelola gedung masih harus menyetujuinya. Setelah pengguna menekan **Ajukan jadwal**, status berubah menjadi **Menunggu persetujuan**.
+
+| Kebutuhan | Hasil yang sesuai |
+| --- | --- |
+| Tombol | Ajukan jadwal |
+| Pesan sesudah tombol ditekan | Jadwal sudah diajukan. Tunggu persetujuan pengelola gedung. |
+| Langkah tutorial | Pilih **Ajukan jadwal**. Pastikan statusnya berubah menjadi **Menunggu persetujuan**. |
+| Analisis draf “Ruangan berhasil dipesan” | Kalimat ini bisa membuat pengguna mengira ruangan sudah pasti tersedia. Pengelola gedung masih perlu menyetujui pengajuan. |
+
+Jika agen tidak bisa mengakses proyek, sertakan bagian yang relevan. Panduan tidak memberi agen akses baru ke berkas, situs, atau akun.
+
+## Cara memasang
+
+Pilih satu cara untuk tiap aplikasi. Perintah lokal dijalankan dari folder repo yang memuat versi UKBI. Setelah memasang, mulai sesi baru.
+
+### Claude Code
+
+Untuk mencoba versi dari salinan lokal, jalankan perintah berikut di terminal.
+
+```sh
+python3 -B scripts/kemas.py
+claude --plugin-dir ./dist/UKBI-plugin.zip
+```
+
+Untuk memasang lewat marketplace lokal, ketik dua perintah berikut di Claude Code. Ganti jalur contoh dengan jalur lengkap repo.
+
+```text
+/plugin marketplace add /jalur/ke/unslop-kalimat-bahasa-indonesia
+/plugin install unslop-kalimat-bahasa-indonesia@unslop-indonesia
+```
+
+Plugin tetap memakai nama paket lama. Jika nama singkat bertabrakan dengan perintah lain, gunakan nama lengkap seperti `/unslop-kalimat-bahasa-indonesia:UKBI-promosi`. Lihat [cara Claude Code memberi nama perintah](https://code.claude.com/docs/en/skills).
+
+### Codex
+
+Jika repo sudah ditautkan dari `~/.agents/skills/`, cukup perbarui salinan itu. Untuk pemasangan baru dengan [Node.js](https://nodejs.org) dan [skills](https://github.com/vercel-labs/skills), jalankan dari folder repo.
+
+```sh
+npx skills add . --skill UKBI -a codex -g
+```
+
+Codex CLI 0.180.0 membaca subskill dari folder utama. Memasang seluruh subskill lagi dengan `--full-depth` bisa menggandakan daftar. Cek lewat `/skills` atau ketik `$UKBI`. Lihat [panduan skill Codex](https://developers.openai.com/codex/skills/).
+
+### Aplikasi lain
+
+Jalankan `python3 -B scripts/kemas.py` untuk membuat paket di `dist/`. Pilih format yang diterima aplikasi.
+
+| Berkas | Isi |
+| --- | --- |
+| `UKBI-plugin.zip` | Plugin Claude dengan 14 perintah. |
+| `unslop-kalimat-bahasa-indonesia.zip` | Satu skill dengan 13 panduan dalam folder rujukan. Nama tampilnya UKBI. ID internal `ukbi` mengikuti [standar Agent Skills](https://agentskills.io/specification) untuk aplikasi yang mewajibkan huruf kecil. |
+| `unslop-kalimat-bahasa-indonesia.md` | Panduan gabungan untuk dilampirkan ke chat. Sebut bagian yang ingin dipakai. Berkas ini tidak memasang perintah atau menyertakan alat Python. |
+
+Periksa versi di [halaman rilis](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/releases) sebelum mengunduh. Rilis 1.x masih memakai satu panduan lama.
+
+## Pengujian
+
+Uji otomatis memeriksa pola kalimat, perubahan fakta yang bisa dikenali alat, kesesuaian nama dan tujuan tautan, panduan bersama, serta isi paket. Uji ini memakai Python 3.9 atau lebih baru dan bisa dijalankan tanpa internet.
+
+```sh
+python3 -B -m unittest discover -s tests
+```
+
+Untuk menilai hasil tulisan, gunakan [18 skenario](evals/) dan [latihan penyuntingan](tests/skenario.md). Buka sesi baru untuk tiap permintaan. Berikan isi `prompt.md` tanpa kriteria penilaian, lalu cocokkan jawaban dengan `graders/`. Periksa terutama tujuan pengguna, batas revisi, ketepatan fakta, dan kelaziman kalimat. Perkiraan durasi suara tetap perlu dicoba dengan penutur aslinya.
+
+<details>
+<summary>Hasil uji versi lama sebelum UKBI dipecah menjadi beberapa skill</summary>
+
+Pada Desember 2026, tiga juri AI menilai 12 soal dengan skala 1 sampai 5 tanpa mengetahui tulisan mana yang memakai skill. Angka ini hanya berlaku untuk versi yang diuji saat itu.
 
 | Penulis | Alami | Bebas rasa terjemahan | Bebas pola mesin | Setia pada fakta | Dipilih terbaik |
 | --- | --- | --- | --- | --- | --- |
@@ -106,13 +131,16 @@ Diuji pada Desember 2026 dengan 12 soal yang tidak dipakai sebagai contoh di ski
 | Sonnet 5.5, versi awal skill | 4,11 | 4,22 | 3,97 | 4,94 | 12 dari 36 |
 | Sonnet 5.5, dengan skill | 4,47 | 4,69 | 4,58 | 4,83 | 20 dari 36 |
 
-Tulisan yang kalah kebanyakan terlalu kering. Sesudah itu diperbaiki, versi terbaru dipilih 15 dari 18 kali saat diadu dengan versi awal. Jurinya AI dan soalnya sedikit, jadi angka ini belum menggantikan penilaian pembaca sungguhan.
+Tulisan yang kalah kebanyakan terlalu kering. Setelah diperbaiki, versi yang diuji saat itu dipilih 15 dari 18 kali saat diadu dengan versi awal. Jurinya AI dan soalnya sedikit, jadi angka ini belum menggantikan penilaian pembaca sungguhan.
+
+</details>
 
 ## Isi repo
 
 | Berkas | Kegunaan |
 | --- | --- |
-| [SKILL.md](SKILL.md) | inti yang dibaca agent setiap kali skill dipakai |
+| [SKILL.md](SKILL.md) | cara memahami tujuan, memilih panduan, dan memeriksa hasil |
+| [Skill khusus](skills/) | petunjuk, contoh, dan cara memeriksa hasil untuk tiap jenis tulisan |
 | [Pilihan kata](references/pilihan-kata.md) | kata baku yang lazim dan yang jarang dipakai |
 | [Kalimat dan paragraf](references/kalimat-dan-paragraf.md) | susunan alami, tiruan bahasa Inggris, menerjemahkan |
 | [Ciri tulisan mesin](references/ciri-tulisan-mesin.md) | pola slop beserta angkanya, dan yang sering salah dituduh |
@@ -126,22 +154,25 @@ Tulisan yang kalah kebanyakan terlalu kering. Sesudah itu diperbaiki, versi terb
 | [Materi dan soal](references/materi-dan-soal.md) | modul, soal, dan pembahasan |
 | [Sumber](references/sumber.md) | rujukan, data, dan batasnya |
 
-Ada juga dua alat kecil. Keduanya butuh Python 3.9 ke atas, berjalan tanpa internet, dan hanya membaca berkas.
+## Alat pemeriksa
+
+Kedua alat ini bekerja tanpa jaringan dan hanya membaca berkas.
 
 ```sh
-python3 scripts/cek_kata.py mangkus efektif   # seberapa sering kata ini dipakai
-python3 scripts/periksa.py naskah.md          # tandai bagian yang perlu dibaca ulang
+python3 scripts/cek_kata.py memfasilitasi membantu
+python3 scripts/periksa.py naskah.md
+python3 scripts/periksa.py hasil.md --asal awal.md
 ```
+
+Data frekuensi memuat 34.797 kata dari percakapan, berita, dan web. Kata yang sering muncul belum tentu pas dalam semua situasi. Misalnya, kata *beranda* jarang muncul di sampel berita, tetapi jika tombol aplikasi bernama **Beranda**, petunjuk pengguna tetap perlu menyebutnya. [Pilihan kata](references/pilihan-kata.md) memuat analisis contoh lain.
+
+Pemeriksa bisa menandai hilangnya “diduga” atau munculnya “karena”. Alat ini belum bisa menilai siapa yang melakukan tindakan atau memastikan bahwa dua kalimat bermakna sama. Baca ulang bagian yang ditandai.
 
 ## Ikut memperbaiki
 
-Menemukan kata yang janggal atau contoh yang kurang alami? [Buka issue](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/issues/new) dan sertakan kalimatnya. Masukan dari luar Jawa juga dicari, karena kata yang lazim di satu daerah belum tentu lazim di daerah lain.
+Jika ada kalimat yang janggal, [buka issue](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/issues/new) dan sertakan contoh yang sudah disamarkan, tujuan teks, serta calon pembacanya. Masukan dari berbagai daerah membantu kami membedakan kebiasaan setempat dari bahasa yang umum dipakai.
 
-Kalau mau mengubah sendiri, tambahkan baris di `data/pilihan-kata.tsv` atau `data/pola.tsv`, lalu jalankan:
-
-```sh
-python3 -B -m unittest discover -s tests
-```
+Panduan bersama bersumber dari bagian **Pahami tujuan dan proyek** di [SKILL.md](SKILL.md). Setelah mengubahnya, jalankan `python3 -B scripts/sinkron.py` lalu uji kembali. Setiap skill menyertakan bagian itu agar tetap bisa dipanggil sendiri. Aturan khusus tiap jenis tulisan disunting langsung di foldernya.
 
 ## Lisensi
 
