@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-vo"
+  short_description: "Buat narasi dan dialog yang enak diucapkan"
+  default_prompt: "Gunakan $UKBI-vo untuk menyesuaikan naskah ini dengan penutur, pendengar, dan waktu yang tersedia."

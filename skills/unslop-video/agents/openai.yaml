@@ -1,4 +1,0 @@
-interface:
-  display_name: "Unslop · Konten video"
-  short_description: "Susun pembuka, adegan, teks layar, dan narasi video"
-  default_prompt: "Gunakan $unslop-video untuk menyusun naskah video dari bahan ini sesuai tujuan, penonton, dan durasinya."

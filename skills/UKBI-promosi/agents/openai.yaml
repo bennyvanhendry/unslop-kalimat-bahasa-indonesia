@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-promosi"
+  short_description: "Tulis penawaran sesuai calon pembeli dan bukti produk"
+  default_prompt: "Gunakan $UKBI-promosi untuk memperbaiki penawaran ini sesuai produk, calon pembeli, dan tujuan promosi."

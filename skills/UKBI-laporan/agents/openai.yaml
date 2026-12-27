@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-laporan"
+  short_description: "Pisahkan hasil, keputusan, usulan, dan tindak lanjut"
+  default_prompt: "Gunakan $UKBI-laporan untuk merapikan catatan ini menjadi laporan tanpa mengubah status keputusan atau tenggat."

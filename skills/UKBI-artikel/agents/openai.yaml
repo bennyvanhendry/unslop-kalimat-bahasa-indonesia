@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-artikel"
+  short_description: "Tulis artikel yang menjawab pertanyaan pembaca"
+  default_prompt: "Gunakan $UKBI-artikel untuk menyusun artikel dari bahan ini sesuai pembaca dan tujuan yang saya sebutkan."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-pesan"
+  short_description: "Sampaikan kabar, permintaan, atau tanggapan dengan jelas"
+  default_prompt: "Gunakan $UKBI-pesan untuk menulis pesan yang sesuai dengan penerima, situasi, dan tindakan yang diharapkan."

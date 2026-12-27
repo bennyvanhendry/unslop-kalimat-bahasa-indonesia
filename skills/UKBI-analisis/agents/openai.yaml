@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-analisis"
+  short_description: "Temukan masalah makna, konteks, dan pilihan kata"
+  default_prompt: "Gunakan $UKBI-analisis untuk menilai apakah naskah ini sesuai dengan tujuan dan bahasa proyek serta menjelaskan apa yang perlu diperbaiki."

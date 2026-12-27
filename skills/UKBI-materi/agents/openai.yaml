@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-materi"
+  short_description: "Jelaskan materi sesuai jenjang dan tujuan belajar"
+  default_prompt: "Gunakan $UKBI-materi untuk memperjelas materi ini sesuai tingkat peserta tanpa mengubah tuntutan soal."

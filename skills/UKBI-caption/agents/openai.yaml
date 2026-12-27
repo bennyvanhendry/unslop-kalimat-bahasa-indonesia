@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-caption"
+  short_description: "Tulis caption sesuai gambar, pembaca, dan gaya akun"
+  default_prompt: "Gunakan $UKBI-caption untuk menulis caption yang melengkapi unggahan dan mengikuti gaya akun ini."

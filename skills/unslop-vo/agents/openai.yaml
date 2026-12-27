@@ -1,4 +1,0 @@
-interface:
-  display_name: "Unslop · Voice over dan dubbing"
-  short_description: "Buat narasi dan dialog yang enak diucapkan"
-  default_prompt: "Gunakan $unslop-vo untuk menyesuaikan naskah ini dengan penutur, pendengar, dan waktu yang tersedia."

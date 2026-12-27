@@ -1,4 +1,0 @@
-interface:
-  display_name: "Unslop · Panduan dan tutorial"
-  short_description: "Susun langkah yang bisa diikuti dan dicek hasilnya"
-  default_prompt: "Gunakan $unslop-panduan untuk menulis panduan yang bisa diikuti pembaca ini dari awal sampai hasilnya terlihat."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-video"
+  short_description: "Susun pembuka, adegan, teks layar, dan narasi video"
+  default_prompt: "Gunakan $UKBI-video untuk menyusun naskah video dari bahan ini sesuai tujuan, penonton, dan durasinya."

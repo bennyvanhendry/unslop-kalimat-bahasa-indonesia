@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-sunting"
+  short_description: "Rapikan kalimat dan terjemahan tanpa menggeser maksud"
+  default_prompt: "Gunakan $UKBI-sunting untuk menyunting bagian ini seperlunya sambil mempertahankan makna dan gaya penulis."

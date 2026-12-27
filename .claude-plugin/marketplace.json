@@ -4,14 +4,14 @@
     "name": "bennyvanhendry"
   },
   "metadata": {
-    "description": "Skill menulis bahasa Indonesia yang alami untuk AI agent."
+    "description": "UKBI membantu menulis dan menyunting bahasa Indonesia sesuai tujuan dan proyek."
   },
   "plugins": [
     {
       "name": "unslop-kalimat-bahasa-indonesia",
       "source": "./",
-      "description": "Panduan menulis dan menyunting bahasa Indonesia yang lazim, alami, tidak terasa terjemahan, dan tidak slop.",
-      "version": "1.0.0",
+      "description": "UKBI memilih panduan sesuai konteks, dari artikel dan berita sampai teks aplikasi, promosi, dan naskah video.",
+      "version": "2.0.0",
       "author": {
         "name": "bennyvanhendry"
       },
@@ -19,11 +19,13 @@
       "category": "writing",
       "strict": false,
       "skills": [
-        "./"
+        "./",
+        "./skills/"
       ],
       "homepage": "https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia",
       "repository": "https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia",
       "keywords": [
+        "ukbi",
         "bahasa-indonesia",
         "indonesian",
         "writing",

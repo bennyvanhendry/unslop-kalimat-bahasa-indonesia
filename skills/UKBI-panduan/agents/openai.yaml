@@ -1,0 +1,4 @@
+interface:
+  display_name: "UKBI-panduan"
+  short_description: "Susun langkah yang bisa diikuti dan dicek hasilnya"
+  default_prompt: "Gunakan $UKBI-panduan untuk menulis panduan yang bisa diikuti pembaca ini dari awal sampai hasilnya terlihat."
