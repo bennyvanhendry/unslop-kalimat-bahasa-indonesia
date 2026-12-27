@@ -34,6 +34,7 @@ Baca keterangan layar dan teks di sekitarnya. Tentukan apa yang baru dilakukan p
 - Untuk kesalahan, sebut apa yang perlu diperbaiki dan caranya jika diketahui. “Masukkan 6 digit kode” lebih membantu daripada “Input tidak valid”. Jangan menjanjikan data aman, menyalahkan koneksi, atau menyuruh membayar lagi saat status pembayaran belum jelas.
 - Di notifikasi, letakkan kabar utama di depan. Untuk petunjuk formulir, jelaskan syarat sebelum pengguna mengirim. Hindari pengulangan antara judul, isi, dan tombol.
 - Gunakan bahasa yang tenang. Hilangkan “Anda” atau “kamu” kalau acuannya jelas. Jangan mengganti istilah yang sama dengan sinonim hanya demi variasi.
+- Sebut benda yang dikenal pengguna. Kalau catatan gagal disimpan tetapi teksnya masih terlihat, “Catatan belum tersimpan. Teks yang kamu ketik masih ada.” lebih jelas daripada “Isianmu tetap tersedia.” Jangan menyalin catatan teknis seperti “penyebab belum diketahui” ke layar.
 
 ## Jaga struktur
 

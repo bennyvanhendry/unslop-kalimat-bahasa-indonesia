@@ -29,7 +29,15 @@ Cari tahu produk atau layanan yang dibahas, siapa calon pembelinya, keputusan ap
 | Mendapat pesanan | Berapa biayanya, apa yang didapat, dan bagaimana memesan? |
 | Mengajak pelanggan kembali | Apa yang baru atau tersedia lagi dan mengapa itu relevan baginya? |
 
-Dahulukan jawaban yang paling memengaruhi keputusan. Hubungkan fitur dengan manfaat yang bisa dijelaskan dari bahan. Untuk pembeli yang memilih ukuran, “Muat laptop 14 inci” lebih berguna daripada “Desain modern untuk segala aktivitas”. Gunakan contoh itu hanya bila ukurannya terbukti.
+Dahulukan jawaban yang paling memengaruhi keputusan. Hubungkan fitur dengan manfaat yang bisa dijelaskan dari bahan. Untuk pembeli yang memilih ukuran tas, “Muat laptop 14 inci” lebih berguna daripada “Desain modern untuk segala aktivitas”. Gunakan contoh itu hanya bila ukurannya terbukti.
+
+## Jika bahan berasal dari bahasa lain
+
+Kenali fungsi tiap bagian sebelum menerjemahkan. Mana yang menyebut masalah pembeli, menunjukkan bukti, menjelaskan manfaat, atau mengajak bertindak? Tutup teks asal, sampaikan maksudnya seperti saat menjawab calon pembeli, lalu cek kembali semua janji dan batasnya.
+
+- Dalam iklan, “Join …” sering menggabungkan jumlah pengguna dan ajakan. Pisahkan keduanya. Contoh untuk “Join 500 shops already using Kasir Kecil. Try it today.” bisa berbunyi “Sudah ada 500 toko yang memakai Kasir Kecil. Coba hari ini.” Jika memang mengundang orang menjadi anggota komunitas, kata “bergabung” tepat.
+- Baca rangkaian kata kerja. “Mulai membangun kebiasaan untuk melakukan pencatatan” bisa menjadi “mulai rutin mencatat”. Pertahankan kata yang menjelaskan apakah orang baru mencoba atau sudah rutin.
+- Hindari jaminan yang tidak ada di bahan. “Pantau perkembangan penjualan” tidak menjanjikan bahwa penjualan pasti naik. “Gratis untuk memulai” tidak menjamin layanan gratis selamanya.
 
 ## Sesuaikan dengan tempatnya
 

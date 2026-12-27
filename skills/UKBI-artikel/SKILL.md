@@ -29,6 +29,8 @@ Temukan pertanyaan yang ingin dijawab pembaca dan apa yang sudah ia tahu. Orang 
 
 Ambil judul dari isi. Mulai dengan jawaban, kejadian, atau rincian yang membuat pertanyaan tadi penting bagi pembaca. Lewati pengantar seperti “Seiring berkembangnya zaman”. Sambungkan paragraf lewat hal yang belum terjawab. Baca kalimat pertama tiap paragraf secara berurutan untuk mencari lompatan atau pengulangan.
 
+Jika diminta beberapa judul, tawarkan sudut yang berbeda dari bahan yang sama. Baca tiap judul tanpa artikelnya. Bisakah pembaca menebak apa yang akan dijelaskan? Ganti ungkapan seperti “kebiasaan kecil” dengan tindakan yang dibahas. Jika judul berisi pertanyaan dan ajakan sekaligus, pilih bagian yang paling jelas. Hitung kembali jumlah pilihan dan panjang tulisan yang diminta.
+
 > Bahan untuk pembaca yang sering meminjam buku sepulang kerja. Perpustakaan dan loket peminjaman tutup pukul lima sore. Kotak pengembalian di luar gedung bisa dipakai hingga pukul delapan malam. Peminjaman hanya di loket.
 >
 > **Masih Bisa Mengembalikan Buku setelah Perpustakaan Tutup?**
