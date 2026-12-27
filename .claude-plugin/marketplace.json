@@ -11,7 +11,7 @@
       "name": "unslop-kalimat-bahasa-indonesia",
       "source": "./",
       "description": "UKBI memilih panduan sesuai konteks, dari artikel dan berita sampai teks aplikasi, promosi, dan naskah video.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "author": {
         "name": "bennyvanhendry"
       },

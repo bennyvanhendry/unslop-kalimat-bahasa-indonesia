@@ -8,6 +8,8 @@ UKBI membantu menulis dan menyunting bahasa Indonesia yang lazim dipakai pembaca
 
 [Daftar perintah](#daftar-perintah) · [Cara memasang](#cara-memasang) · [Cara kerja](#cara-kerja) · [Pengujian](#pengujian) · [Isi repo](#isi-repo)
 
+**UKBI 2.1.0** bisa diunduh sebagai [plugin Claude Code](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/releases/download/v2.1.0/UKBI-plugin.zip), [skill portabel](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/releases/download/v2.1.0/unslop-kalimat-bahasa-indonesia.zip), atau [panduan Markdown](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/releases/download/v2.1.0/unslop-kalimat-bahasa-indonesia.md).
+
 ## Daftar perintah
 
 Nama di kolom kiri bisa diketik di Claude Code. Di Codex, pilih lewat `/skills` atau ganti garis miring dengan `$`, misalnya `$UKBI-promosi`.
@@ -70,43 +72,41 @@ Pilih satu cara untuk tiap aplikasi. Perintah lokal dijalankan dari folder repo 
 
 ### Claude Code
 
-Untuk mencoba versi dari salinan lokal, jalankan perintah berikut di terminal.
+Untuk memasang dari GitHub, jalankan dua perintah berikut di Claude Code.
+
+```text
+/plugin marketplace add bennyvanhendry/unslop-kalimat-bahasa-indonesia
+/plugin install unslop-kalimat-bahasa-indonesia@unslop-indonesia
+```
+
+Jika sudah mengunduh `UKBI-plugin.zip`, coba dengan `claude --plugin-dir ./UKBI-plugin.zip` dari folder unduhan. Untuk membuat paket sendiri, jalankan dari folder repo.
 
 ```sh
 python3 -B scripts/kemas.py
 claude --plugin-dir ./dist/UKBI-plugin.zip
 ```
 
-Untuk memasang lewat marketplace lokal, ketik dua perintah berikut di Claude Code. Ganti jalur contoh dengan jalur lengkap repo.
-
-```text
-/plugin marketplace add /jalur/ke/unslop-kalimat-bahasa-indonesia
-/plugin install unslop-kalimat-bahasa-indonesia@unslop-indonesia
-```
-
-Plugin tetap memakai nama paket lama. Jika nama singkat bertabrakan dengan perintah lain, gunakan nama lengkap seperti `/unslop-kalimat-bahasa-indonesia:UKBI-promosi`. Lihat [cara Claude Code memberi nama perintah](https://code.claude.com/docs/en/skills).
+Untuk memasang dari salinan lokal, ganti nama repo pada perintah pertama dengan jalur lengkap folder repo. Jika nama singkat bertabrakan dengan perintah lain, gunakan nama lengkap seperti `/unslop-kalimat-bahasa-indonesia:UKBI-promosi`. Lihat [cara Claude Code memberi nama perintah](https://code.claude.com/docs/en/skills).
 
 ### Codex
 
-Jika repo sudah ditautkan dari `~/.agents/skills/`, cukup perbarui salinan itu. Untuk pemasangan baru dengan [Node.js](https://nodejs.org) dan [skills](https://github.com/vercel-labs/skills), jalankan dari folder repo.
+Jika repo sudah ditautkan dari `~/.agents/skills/`, cukup perbarui salinan itu. Untuk pemasangan baru dari GitHub, gunakan [Node.js](https://nodejs.org) dan [skills](https://github.com/vercel-labs/skills).
 
 ```sh
-npx skills add . --skill UKBI -a codex -g
+npx skills add bennyvanhendry/unslop-kalimat-bahasa-indonesia --skill UKBI -a codex -g
 ```
 
-Codex CLI 0.180.0 membaca subskill dari folder utama. Memasang seluruh subskill lagi dengan `--full-depth` bisa menggandakan daftar. Cek lewat `/skills` atau ketik `$UKBI`. Lihat [panduan skill Codex](https://developers.openai.com/codex/skills/).
+Untuk memasang dari folder repo, ganti `bennyvanhendry/unslop-kalimat-bahasa-indonesia` dengan `.`. Codex CLI 0.180.0 membaca subskill dari folder utama. Memasang seluruh subskill lagi dengan `--full-depth` bisa menggandakan daftar. Cek lewat `/skills` atau ketik `$UKBI`. Lihat [panduan skill Codex](https://developers.openai.com/codex/skills/).
 
 ### Aplikasi lain
 
-Jalankan `python3 -B scripts/kemas.py` untuk membuat paket di `dist/`. Pilih format yang diterima aplikasi.
+Pilih format yang diterima aplikasi dari [rilis terbaru](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/releases/latest).
 
 | Berkas | Isi |
 | --- | --- |
 | `UKBI-plugin.zip` | Plugin Claude dengan 14 perintah. |
 | `unslop-kalimat-bahasa-indonesia.zip` | Satu skill dengan 13 panduan dalam folder rujukan. Nama tampilnya UKBI. ID internal `ukbi` mengikuti [standar Agent Skills](https://agentskills.io/specification) untuk aplikasi yang mewajibkan huruf kecil. |
 | `unslop-kalimat-bahasa-indonesia.md` | Panduan gabungan untuk dilampirkan ke chat. Sebut bagian yang ingin dipakai. Berkas ini tidak memasang perintah atau menyertakan alat Python. |
-
-Periksa versi di [halaman rilis](https://github.com/bennyvanhendry/unslop-kalimat-bahasa-indonesia/releases) sebelum mengunduh. Rilis 1.x masih memakai satu panduan lama.
 
 ## Pengujian
 
@@ -117,6 +117,8 @@ python3 -B -m unittest discover -s tests
 ```
 
 Untuk menilai hasil tulisan, gunakan [18 skenario](evals/) dan [latihan penyuntingan](tests/skenario.md). Buka sesi baru untuk tiap permintaan. Berikan isi `prompt.md` tanpa kriteria penilaian, lalu cocokkan jawaban dengan `graders/`. Periksa terutama tujuan pengguna, batas revisi, ketepatan fakta, dan kelaziman kalimat. Perkiraan durasi suara tetap perlu dicoba dengan penutur aslinya.
+
+Pada audit 2.1.0, agen yang memakai `UKBI-analisis` menandai 20 dari 20 kalimat yang perlu ditinjau dalam satu uji terpisah. Skrip `periksa.py` menandai 5 dari 20. Keduanya membiarkan 20 kalimat yang sudah wajar. Kalimat uji dan penilaian awalnya dibuat oleh agen lain. Ini uji kecil dengan contoh buatan. Baca naskah secara utuh, terutama untuk menilai terjemahan harfiah, nada, dan ketepatan makna.
 
 <details>
 <summary>Hasil uji versi lama sebelum UKBI dipecah menjadi beberapa skill</summary>
@@ -159,14 +161,14 @@ Tulisan yang kalah kebanyakan terlalu kering. Setelah diperbaiki, versi yang diu
 Kedua alat ini bekerja tanpa jaringan dan hanya membaca berkas.
 
 ```sh
-python3 scripts/cek_kata.py memfasilitasi membantu
+python3 scripts/cek_kata.py --ranah berita gawai ponsel
 python3 scripts/periksa.py naskah.md
-python3 scripts/periksa.py hasil.md --asal awal.md
+python3 scripts/periksa.py hasil.md --asal awal.md --istilah "Ajukan jadwal" --istilah "Menunggu persetujuan"
 ```
 
-Data frekuensi memuat 34.797 kata dari percakapan, berita, dan web. Kata yang sering muncul belum tentu pas dalam semua situasi. Misalnya, kata *beranda* jarang muncul di sampel berita, tetapi jika tombol aplikasi bernama **Beranda**, petunjuk pengguna tetap perlu menyebutnya. [Pilihan kata](references/pilihan-kata.md) memuat analisis contoh lain.
+Data frekuensi memuat 34.797 kata dari teks film, berita, dan web. Gunakan `--ranah` untuk memilih satu sampel. Saran penyunting ditampilkan terpisah. Bila menu aplikasi bernama **Beranda**, gunakan nama itu dalam petunjuk meski *beranda* jarang muncul dalam berita. Lihat [contoh pilihan kata](references/pilihan-kata.md) dan [cara membandingkan pemakaian](references/sumber.md#perbandingan-pemakaian).
 
-Pemeriksa bisa menandai hilangnya “diduga” atau munculnya “karena”. Alat ini belum bisa menilai siapa yang melakukan tindakan atau memastikan bahwa dua kalimat bermakna sama. Baca ulang bagian yang ditandai.
+Ulangi `--istilah` untuk nama fitur atau produk yang harus tetap sama. Dengan `--asal`, pemeriksa menandai perubahan istilah, hilangnya “diduga”, atau munculnya “karena”. Alat ini belum bisa menilai siapa yang melakukan tindakan atau memastikan bahwa dua kalimat bermakna sama. Lihat [batas pemeriksaan](references/menyunting.md#alat-periksa).
 
 ## Ikut memperbaiki
 

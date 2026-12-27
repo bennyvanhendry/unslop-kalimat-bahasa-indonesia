@@ -69,10 +69,20 @@ class Rilis(unittest.TestCase):
     def test_plugin_memuat_skill_utama_dan_semua_subskill(self):
         kemas.buat_plugin(self.tujuan)
         with ZipFile(self.tujuan) as z:
-            self.assertIn(".", json.loads(z.read(".claude-plugin/plugin.json"))["skills"])
+            plugin = json.loads(z.read(".claude-plugin/plugin.json"))
+            self.assertIn(".", plugin["skills"])
+            toko = json.loads((AKAR / ".claude-plugin/marketplace.json").read_text(encoding="utf-8"))
+            self.assertEqual(plugin["version"], toko["plugins"][0]["version"])
+            self.assertEqual(plugin["name"], kemas.NAMA)
             for berkas in [AKAR / "SKILL.md"] + KHUSUS:
                 self.assertEqual(z.read(berkas.relative_to(AKAR).as_posix()), berkas.read_bytes())
             self.assertFalse(any(s.startswith(("tests/", "evals/", "dist/", ".git/")) for s in z.namelist()))
+
+    def test_tautan_unduhan_sesuai_versi_dan_nama_paket(self):
+        sumber = json.loads((AKAR / ".claude-plugin/marketplace.json").read_text(encoding="utf-8"))["plugins"][0]
+        readme = (AKAR / "README.md").read_text(encoding="utf-8")
+        for nama in ["UKBI-plugin.zip", kemas.NAMA + ".zip", kemas.NAMA + ".md"]:
+            self.assertIn(f"({sumber['repository']}/releases/download/v{sumber['version']}/{nama})", readme)
 
     def test_gabungan_tidak_mengulang_konteks(self):
         kemas.buat_satu_berkas(self.tujuan)
