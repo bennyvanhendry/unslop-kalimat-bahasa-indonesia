@@ -165,6 +165,8 @@ class Judul(unittest.TestCase):
 class Makna(unittest.TestCase):
     def test_status_berita_dan_keputusan(self):
         for awal, hasil in (("Jembatan diduga retak.", "Jembatan retak."),
+                            ("Warga menduga jembatan retak.", "Jembatan retak."),
+                            ("Panitia berencana menunda rapat.", "Panitia menunda rapat."),
                             ("Menurut warga, pasar tutup.", "Pasar tutup."),
                             ("Dana diusulkan.", "Dana disetujui."),
                             ("Pesanan akan dikirim.", "Pesanan sudah dikirim.")):

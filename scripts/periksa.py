@@ -39,9 +39,11 @@ BATAS = re.compile(
     re.IGNORECASE,
 )
 STATUS = re.compile(
-    r"\b(?:diduga|dugaan|diperkirakan|menurut|dikabarkan|dikonfirmasi|dipastikan|"
-    r"rencana(?:nya)?|direncanakan|diusulkan|mengusulkan|usulan|ditargetkan|"
-    r"diajukan|disetujui|ditolak|ditunda|dibatalkan|dijadwalkan|menunggu|"
+    r"\b(?:diduga|menduga|dugaan|diperkirakan|memperkirakan|menurut|dikabarkan|"
+    r"dikonfirmasi|mengonfirmasi|dipastikan|memastikan|rencana(?:nya)?|direncanakan|"
+    r"berencana|merencanakan|diusulkan|mengusulkan|usulan|ditargetkan|menargetkan|"
+    r"diajukan|mengajukan|disetujui|menyetujui|ditolak|menolak|ditunda|menunda|"
+    r"dibatalkan|membatalkan|dijadwalkan|menjadwalkan|menunggu|"
     r"akan|sedang|masih|sudah|telah)\b",
     re.IGNORECASE,
 )
