@@ -1,3 +1,4 @@
+import re
 import subprocess
 import sys
 import tempfile
@@ -50,6 +51,16 @@ class Data(unittest.TestCase):
         self.assertEqual(label(data["jikalau"], "web"), "lazim")
         self.assertEqual(label(data.get("mangkus"), "web"), "belum ada data")
         self.assertEqual(jenis("Cara ini mangkus."), {"padanan"})
+
+    def test_angka_rujukan_cocok_dengan_data(self):
+        data = muat_frekuensi()
+        rujukan = (ROOT / "references/pilihan-kata.md").read_text(encoding="utf-8")
+        tabel = re.findall(r"([a-z-]+) \((tidak ada|[\d,]+ / [\d,]+ / [\d,]+)\)", rujukan)
+        self.assertGreaterEqual(len(tabel), 25)
+        for kata, angka in tabel:
+            with self.subTest(kata=kata):
+                nilai = None if angka == "tidak ada" else tuple(float(a.replace(",", ".")) for a in angka.split(" / "))
+                self.assertEqual(data.get(kata), nilai)
 
 
 class PolaKalimat(unittest.TestCase):

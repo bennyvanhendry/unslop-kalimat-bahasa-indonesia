@@ -51,7 +51,7 @@ Baca ungkapan dalam konteksnya. Contoh berikut menunjukkan pilihan untuk maksud 
 
 | Ungkapan | Padanan Inggris | Pilihan lain | Pertimbangan |
 | --- | --- | --- | --- |
-| tempat di mana anak-anak bermain | where | tempat anak-anak bermain | bertanya tempat |
+| tempat di mana anak-anak bermain | where | tempat anak-anak bermain | pertahankan “di mana” untuk menanyakan lokasi, termasuk dalam “Ia bertanya di mana taman itu berada” |
 | ..., yang mana sangat membantu | which | … dan itu sangat membantu | “yang mana?” wajar saat memilih |
 | itulah mengapa | that's why | makanya, karena itu | “makanya” bisa terdengar menyalahkan |
 | tidak pernah semudah ini | never been easier | baru kali ini semudah itu | klaim ini lebih kuat daripada “sekarang lebih mudah” |
@@ -67,10 +67,10 @@ Baca ungkapan dalam konteksnya. Contoh berikut menunjukkan pilihan untuk maksud 
 | memberikan Anda diskon | give you | Anda dapat diskon, memberi Anda diskon | |
 | membuat Anda merasa tenang | make you feel | membuat Anda tenang | pertahankan “merasa” bila kesan pribadi penting |
 | sehingga Anda dapat menghemat | so that you can | sehingga Anda bisa berhemat | untuk tujuan, gunakan “agar Anda bisa berhemat” |
-| mencoba untuk memahami | try to | mencoba memahami | menyatakan tujuan |
+| mencoba untuk memahami | try to | mencoba memahami | pertahankan “untuk” bila menyatakan tujuan, seperti “berhenti untuk beristirahat” |
 | entah Anda pemula atau ahli | whether you're | baik pemula maupun ahli | sesuaikan dengan kelanjutan kalimat |
 | satu dari yang terbaik | one of the best | salah satu yang terbaik | perbandingan jumlah |
-| ini semua tentang keseimbangan | it's all about | yang dicari keseimbangan | |
+| ini semua tentang keseimbangan | it's all about | yang penting, keduanya seimbang | sebutkan hal yang perlu diseimbangkan bila diketahui |
 | banyak orang di luar sana | out there | banyak orang | |
 | berbasis di Malang | based in | berkantor di Malang bila lokasi kantor diketahui | pusat kegiatan memang di Malang |
 | membawa bisnis ke level berikutnya | next level | sebut apa yang membaik | |

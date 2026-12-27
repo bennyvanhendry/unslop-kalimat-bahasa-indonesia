@@ -1,12 +1,12 @@
 # Ciri tulisan mesin
 
-Daftar ini dipakai untuk membaca ulang naskah sendiri. Jangan dipakai untuk menuduh tulisan orang. Dalam satu pengujian, tujuh detektor menandai 61% esai karya penulis yang bahasa Inggrisnya bahasa kedua sebagai buatan AI.
+Gunakan daftar ini untuk menilai kejelasan naskah. Pola bahasa tidak bisa memastikan siapa penulisnya. [Penelitian detektor AI](https://arxiv.org/abs/2304.02819) menemukan banyak kekeliruan pada esai berbahasa Inggris karya penutur bahasa kedua. Hasil itu tidak mengukur tulisan berbahasa Indonesia.
 
 Isi: [Angkanya](#angkanya) · [Pola susunan](#pola-susunan) · [Kata yang patut dicurigai](#kata-yang-patut-dicurigai) · [Yang bukan ciri mesin](#yang-bukan-ciri-mesin) · [Memperbaiki tanpa membuat pola baru](#memperbaiki-tanpa-membuat-pola-baru)
 
 ## Angkanya
 
-Dihitung dari 3.000 pasang berita berjudul sama, satu ditulis wartawan dan satu ditulis ChatGPT (2023). Angkanya per sejuta kata.
+Angka per sejuta kata ini berasal dari penghitungan terdahulu atas 3.000 pasang berita berjudul sama dalam [sampel M4](https://github.com/mbzuai-nlp/M4). Dalam tiap pasangan, satu berita ditulis wartawan dan satu lagi dibuat oleh ChatGPT pada 2023.
 
 | Lebih sering di mesin | Mesin | Manusia | Lebih sering di manusia | Mesin | Manusia |
 | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Dihitung dari 3.000 pasang berita berjudul sama, satu ditulis wartawan dan satu 
 
 Bedanya juga ada pada isi. Kalimat yang memuat angka: 185 dari 1.000 di teks mesin, 316 di teks manusia. Tulisan yang ditutup dengan harapan atau ajakan: 38% banding 3%. Tulisan mesin lebih umum, lebih resmi, dan panjang kalimatnya lebih seragam.
 
-Model yang lebih baru jarang memakai klise lama. Dari 36 tulisan AI tahun 2026 yang diperiksa untuk panduan ini, yang masih berulang adalah pola susunan di bawah.
+Pola di bawah ini juga terlihat pada sebagian dari 36 tulisan uji tahun 2026. Sampelnya terlalu kecil untuk menyimpulkan kebiasaan semua model, penulis, atau jenis tulisan.
 
 ## Pola susunan
 
@@ -34,7 +34,7 @@ Model yang lebih baru jarang memakai klise lama. Dari 36 tulisan AI tahun 2026 y
 | Kalimat pengumuman | "Di tulisan ini kita bahas satu per satu." | Menunda isi | Hapus | Dokumen panjang yang perlu peta |
 | Penutup pepatah | "Dapur bersih, hati pun senang." | Bisa ditempel di tulisan apa saja | Berhenti di butir terakhir | Slogan yang memang diminta |
 | Penutup harapan | "Semoga semua pihak dapat bekerja sama." | Tidak ada yang bisa dilakukan pembaca | Tindakan yang jelas, atau berhenti | Doa dan ucapan dalam surat pribadi |
-| Merangkul pembaca | "Kamu tidak sendirian." | Tiruan Inggris, akrabnya dibuat-buat | Lanjut ke isi | |
+| Ungkapan dukungan | “Kamu tidak sendirian.” | Bisa terasa hambar bila menggantikan jawaban yang ditunggu | Jawab masalah pembaca dan jelaskan bantuan yang tersedia | Penutur memang ingin memberi dukungan |
 | Pasangan pendek berulang | "Rencananya hemat. Nyatanya boros." | Iramanya langsung terbaca sebagai rumus | Gabungkan sebagian | Sekali, di tempat yang tepat |
 | Pertanyaan yang dijawab sendiri | "Hasilnya? Mengejutkan." | Menahan isi | Tulis hasilnya | Naskah lisan, sesekali |
 | Generalisasi | "Hampir semua orang pernah mengalaminya." | Tampak seperti data | Sebut kejadian yang diketahui atau hapus klaimnya | Ada sumbernya |
@@ -48,18 +48,18 @@ Formatnya juga sering berlebihan: tebal di setiap butir, daftar berpoin untuk ha
 
 Kata-kata ini tidak salah. Yang perlu ditanya: apa isinya kalau kata itu dihapus?
 
-- **Penilaian tanpa ukuran:** sangat penting, krusial, signifikan, luar biasa, berkualitas. Sebut akibat atau angkanya.
+- **Penilaian tanpa ukuran** seperti “sangat penting” atau “luar biasa” perlu alasan. Jika ada angka, jelaskan besarnya perubahan. Pertahankan makna teknis “signifikan” dalam statistik.
 - **Kata program:** meningkatkan, mewujudkan, mengoptimalkan, memastikan, mendorong, upaya, komitmen, sinergi. Sebut tindakannya.
 - **Kiasan pinjaman:** lanskap digital, ekosistem, perjalanan, jantung, napas baru, simfoni. Pakai kata harfiahnya.
 - **Pembuka:** di era digital, seiring perkembangan zaman, tidak dapat dipungkiri, perlu diketahui bahwa, tahukah kamu.
-- **Pasangan sifat:** aman dan nyaman, efektif dan efisien, cepat dan mudah. Pilih satu yang bisa dibuktikan.
+- **Pasangan sifat** seperti “cepat dan mudah” perlu diperiksa satu per satu. Pertahankan keduanya bila memang berbeda dan ada dasarnya.
 - **Sisa obrolan:** tentu, berikut adalah, semoga membantu, jangan ragu untuk menghubungi.
 
 ## Yang bukan ciri mesin
 
-- **Bentuk pasif.** Penulis manusia malah sedikit lebih sering memakainya.
+- **Bentuk pasif.** “Paketnya sudah dikirim” sesuai jika pembaca menunggu kabar paket.
 - **"Merupakan" dan "adalah".** Bedanya tipis, dan dokumen resmi memang memakainya.
-- **"Memang", "masih", "saja", "daripada".** Tidak ada bedanya antara manusia dan mesin, jadi menaburkannya tidak membuat tulisan terdengar asli.
+- **“Memang”, “masih”, “saja”, “daripada”.** Masing-masing punya fungsi. Menghapus “masih” dari “masih menunggu” bisa menghilangkan penekanan pada lamanya proses.
 - **Ejaan yang rapi dan ragam resmi.** Laporan memang seharusnya begitu.
 - **Satu "selain itu" atau satu rincian bertiga.** Yang bermasalah adalah pengulangannya.
 

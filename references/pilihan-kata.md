@@ -1,22 +1,23 @@
 # Pilihan kata yang tepat dan lazim
 
-Kamus menjawab apakah sebuah kata baku. Kamus tidak menjawab apakah orang memakainya. Buku penyuluhan Badan Bahasa sendiri memasukkan kelaziman sebagai syarat memilih kata, karena kata yang belum lazim mengganggu pemahaman. Panduan pelokalan Microsoft untuk bahasa Indonesia juga menyarankan istilah yang lebih populer walaupun kurang formal.
+Mulailah dari apa yang ingin disampaikan. Periksa makna dan bentuk kata di kamus. Untuk menilai apakah pembaca mengenalnya, cari contoh di proyek, media, atau percakapan sejenis. [Badan Bahasa](sumber.md#kaidah-dan-anjuran) memasukkan kelaziman sebagai pertimbangan dalam memilih kata.
 
 Isi berkas ini:
 [Tiga saringan](#tiga-saringan) ·
 [Istilah teknologi dan kantor](#istilah-teknologi-dan-kantor) ·
 [Kata resmi dan kata sehari-hari](#kata-resmi-dan-kata-sehari-hari) ·
+[Menilai pilihan dengan data](#menilai-pilihan-dengan-data) ·
 [Ejaan dalam tulisan baku](#ejaan-dalam-tulisan-baku) ·
 [Bentuk baku yang terasa ganjil](#bentuk-baku-yang-terasa-ganjil) ·
 [Mengecek sendiri](#mengecek-sendiri)
 
 ## Tiga saringan
 
-1. **Tepat.** Maknanya memang yang dimaksud. "Acuh" berarti peduli, "daripada" hanya untuk perbandingan, "sehingga" menyatakan akibat dan "supaya" menyatakan tujuan.
-2. **Lazim.** Pembacanya pernah mendengar kata itu dipakai orang. Kelaziman bergantung pada pembaca: *galat* wajar bagi statistikawan dan asing bagi pembeli di toko daring.
-3. **Baku bentuknya.** Ejaannya mengikuti KBBI dan EYD.
+1. **Tepat.** Periksa arti dalam kalimat. “Supaya” menyatakan tujuan. “Sehingga” menyatakan akibat.
+2. **Lazim.** Perhatikan siapa yang membaca. *Galat* bisa menunjuk besaran tertentu dalam statistik. Pembeli yang gagal membayar lebih terbantu jika tahu status pembayarannya.
+3. **Sesuai ragamnya.** Gunakan bentuk baku dalam tulisan resmi. Dalam dialog dan pesan pribadi, pertahankan kebiasaan penutur sesuai batas revisi.
 
-Kalau saringan kedua dan ketiga bertabrakan, putuskan begini.
+Jika pilihannya belum jelas, pertimbangkan situasinya.
 
 | Keadaan | Keputusan |
 | --- | --- |
@@ -30,27 +31,27 @@ Kalau saringan kedua dan ketiga bertabrakan, putuskan begini.
 
 ## Istilah teknologi dan kantor
 
-Angka menunjukkan kemunculan per sejuta kata di percakapan, berita, dan web. Tanda "tidak ada" berarti kata itu tidak masuk 34 ribu kata tersering di ketiganya.
+Angka menunjukkan kemunculan per sejuta kata dalam teks film, berita, dan web, berurutan dari kiri. “Tidak ada” berarti kata itu tidak masuk tabel yang mensyaratkan kemunculan di sedikitnya dua ranah. Kata tersebut mungkin dikenal luas dalam bidang tertentu.
 
 | Maksud | Pilihan untuk pembaca umum | Pilihan lain menurut konteks |
 | --- | --- | --- |
 | terhubung internet | daring (0,7 / 20 / 41), online (24 / 182 / 767) | dalam jaringan |
 | tidak lewat internet | offline (1,8 / 12 / 53), tanpa internet, atau tatap muka jika benar-benar bertemu | luring (0 / 1,2 / 6) |
 | tautan ke halaman | tautan (1,1 / 12 / 61), link | pranala (tidak ada) |
-| situs | situs (30 / 157 / 461), web; laman untuk satu halaman | |
+| situs | situs (29 / 157 / 461), web | laman untuk satu halaman |
 | surat elektronik | email (18 / 16 / 221) | surel (3,5 / 1,9 / 2,2) |
-| telepon genggam | HP, ponsel (66 / 147 / 246) | gawai (0 / 11 / 5) |
+| perangkat | perangkat, gawai (0 / 11 / 5) | HP, ponsel (66 / 147 / 246) jika memang telepon genggam |
 | peramban web | browser (0,8 / 3,7 / 65) | peramban (0 / 1 / 3,1) |
 | komputer yang melayani permintaan jaringan | server (14 / 13 / 116) | peladen (tidak ada) |
 | siaran audio | podcast (0,3 / 2,1 / 23) | siniar (tidak ada) |
-| teks di bawah unggahan | caption (0,1 / 4,8 / 13), keterangan foto | takarir (tidak ada; di KBBI artinya teks dialog film) |
+| teks di bawah unggahan | caption (0,1 / 4,8 / 13), keterangan foto | takarir (tidak ada) jika itu istilah proyek. Periksa apakah yang dimaksud teks dialog film. |
 | pesohor internet | influencer (0 / 3 / 47) | pemengaruh (tidak ada) |
 | pengguna internet | warganet (0 / 23 / 36), netizen (0,2 / 147 / 59) | |
 | foto diri | selfie (2,5 / 29 / 29) | swafoto (0 / 7 / 1,9) |
 | ada yang salah | kesalahan, gagal, error (1,6 / 28 / 36) | galat (tidak ada) |
 | nama dagang | merek (10 / 46 / 224) | jenama (tidak ada) |
 | salah tik | salah ketik | saltik (tidak ada) |
-| orang yang dihubungi | kontak, atau nama orangnya | narahubung (tidak ada; masih wajar di poster acara) |
+| orang yang dihubungi | kontak, atau nama orangnya | narahubung (tidak ada) lazim di poster acara |
 | mengambil dan mengirim berkas | unduh, unggah | |
 | rahasia masuk akun | kata sandi | |
 | tampilan sebelum jadi | pratinjau | pratayang (tidak ada) |
@@ -60,11 +61,11 @@ Angka menunjukkan kemunculan per sejuta kata di percakapan, berita, dan web. Tan
 | berhasil guna | efektif (16 / 68 / 243) | mangkus (tidak ada) |
 | berdaya guna | efisien (7 / 23 / 110), hemat | sangkil (tidak ada) |
 
-Dalam satu survei, 91,9% dari 160 responden lebih nyaman dengan istilah Inggris untuk komputer dan internet. Pada survei lain hampir semua orang mengenali *siniar* dan *pratinjau*, tetapi hanya 3% memilih memakai *siniar*. Dikenal belum tentu dipakai.
+Jika label di layar berbunyi **Alamat surel**, gunakan **Alamat surel** dalam panduan. Jika labelnya **Alamat email**, gunakan yang itu. Dalam [sampel antarmuka Firefox](sumber.md#perbandingan-pemakaian), “peramban” muncul 21 kali dan “browser” sekali. Di kolom web pada tabel di atas, urutannya terbalik. Untuk petunjuk penggunaan, dahulukan apa yang akan dicari pengguna di layar.
 
 ## Kata resmi dan kata sehari-hari
 
-Kolom kiri tidak salah. Kata-kata itu cocok untuk surat dinas, laporan, dan ketentuan. Di tulisan umum, kolom tengah lebih enak dibaca.
+Gunakan tabel ini untuk mencari pilihan. Baca ulang seluruh kalimat setelah mencoba padanan. Dalam pesan resmi kepada pelanggan, “Anda bisa” dan “Anda dapat” sama-sama wajar. Pilih sesuai kebiasaan layanan itu.
 
 | Resmi | Umum | Santai |
 | --- | --- | --- |
@@ -90,9 +91,17 @@ Kolom kiri tidak salah. Kata-kata itu cocok untuk surat dinas, laporan, dan kete
 | tersebut | itu, atau -nya | itu |
 | sebagaimana | seperti | kayak |
 
-Bukti pemakaiannya: dalam ulasan dan cuitan asli Indonesia, *kenapa* muncul 241 kali dan *mengapa* 32 kali, *pakai* dan *pake* 600 kali sedangkan *menggunakan* 144 kali. Di rekaman percakapan Jakarta, *aja* muncul 505 kali dan *saja* 6 kali.
+Dalam [sampel Instagram](sumber.md#perbandingan-pemakaian), *punya* muncul 124 kali dan *memiliki* 4 kali. Bentuk *pake* juga lebih sering muncul daripada *pakai*. Itu membantu mengenali gaya obrolan. Untuk tutorial umum, “Pakai kabel bawaan” tetap lebih sesuai daripada “Pake kabel bawaan”.
 
 Baca frasa utuh sebelum mengganti kata. “Dapat mengajukan” bisa menjadi “bisa mengajukan”. Dalam “dapat bantuan”, kata “dapat” berarti menerima. Mengubahnya menjadi “bisa bantuan” justru merusak kalimat.
+
+Periksa juga pasangan kata dan tindakan yang dimaksud.
+
+| Draf | Bila maksudnya jelas | Kapan perlu berhati-hati |
+| --- | --- | --- |
+| Aku akan memberimu sebuah panggilan nanti malam. | Nanti malam aku telepon, ya. | “Surat panggilan” dan “nama panggilan” punya arti lain. |
+| Tim sedang bekerja pada perbaikan galat. | Tim sedang memperbaiki galat. | Nama galat atau kode kesalahan di layar harus tetap sama. |
+| Mohon melakukan pengisian formulir. | Mohon isi formulir. | “Mohon” menjaga nada permintaan. Jangan mengubahnya menjadi “wajib”. |
 
 ## Menilai pilihan dengan data
 
@@ -100,11 +109,11 @@ Coba `python3 scripts/cek_kata.py memfasilitasi membantu signifikan beranda`. Ha
 
 | Temuan per sejuta kata | Keputusan saat menyunting |
 | --- | --- |
-| *Membantu* muncul 501 kali di percakapan dan *memfasilitasi* 1,2 kali. | Untuk layanan, jelaskan bantuan konkretnya. “Panitia menyediakan ruang rapat” cocok bila tugasnya menyediakan tempat. “Panitia memandu rapat” menyatakan peran yang berbeda. |
-| *Signifikan* muncul 97 kali di berita dan 7,3 kali di percakapan. | Pertahankan “signifikan secara statistik”. Selisih yang signifikan bisa kecil. Untuk berita harga, sebutkan besarnya kenaikan bila diketahui. |
+| *Membantu* muncul 501 kali di teks film dan *memfasilitasi* 1,2 kali. | Untuk layanan, jelaskan bantuan konkretnya. “Panitia menyediakan ruang rapat” cocok bila tugasnya menyediakan tempat. “Panitia memandu rapat” menyatakan peran yang berbeda. |
+| *Signifikan* muncul 97 kali di berita dan 7,3 kali di teks film. | Pertahankan “signifikan secara statistik”. Selisih yang signifikan bisa kecil. Untuk berita harga, sebutkan besarnya kenaikan bila diketahui. |
 | *Beranda* muncul 2,3 kali di berita dan 12 kali di web. | Jika menu aplikasi bernama **Beranda**, gunakan nama itu dalam petunjuk. Pengguna perlu menemukan label yang sama di layar. |
 
-Gunakan kolom yang paling dekat dengan situasi pembaca. Sampel percakapan berasal dari teks film. Tidak ada kolom tersendiri untuk tombol aplikasi atau rekaman percakapan pelanggan.
+Gunakan kolom yang paling dekat dengan situasi pembaca. Tidak ada kolom tersendiri untuk tombol aplikasi atau rekaman percakapan pelanggan.
 
 ## Ejaan dalam tulisan baku
 
@@ -133,8 +142,9 @@ Beberapa bentuk baku benar tetapi mengganjal bagi sebagian pembaca. Tetap tulis 
 
 ```sh
 python3 scripts/cek_kata.py luring offline pramusaji pelayan
+python3 scripts/cek_kata.py --ranah berita gawai ponsel
 ```
 
-Alat ini menampilkan frekuensi per sejuta kata dan label *lazim*, *cukup lazim*, *jarang*, atau *sangat jarang*. Label *belum ada data* berarti kata itu tidak masuk daftar, sehingga kelazimannya belum bisa dinilai dari tabel ini. Beritanya dari 2016 sampai 2018, webnya dari 2021 sampai 2024, dan percakapannya dari teks film. Kata yang baru naik belakangan bisa tampak lebih jarang daripada kenyataannya, jadi pakai angkanya sebagai petunjuk.
+Pilih `--ranah teks-film`, `--ranah berita`, atau `--ranah web` untuk melihat satu sampel. Tanpa opsi itu, alat menampilkan ketiga nilai dan memberi label berdasarkan rata-rata dua nilai terbesar. Jika bentuk lengkap tidak ada, alat bisa menampilkan data untuk bentuk lain setelah melepas satu akhiran. Periksa nama bentuk yang ditampilkan. Saran penyunting di kolom terakhir terpisah dari [label frekuensi](sumber.md#data-kelaziman).
 
 Kalau tidak bisa menjalankan alat, tanyakan tiga hal: pernahkah kata ini terdengar di obrolan atau berita harian, apakah pembaca akan berhenti untuk menebak artinya, dan adakah kata lain yang lebih pendek dengan makna sama.
