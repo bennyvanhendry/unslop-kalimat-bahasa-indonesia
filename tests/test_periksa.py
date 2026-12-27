@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from scripts.cek_kata import bentuk_dasar, label, muat_frekuensi, muat_pilihan
-from scripts.periksa import beda, kata_jarang, muat_pola, tinjau, tinjau_judul, unsur
+from scripts.periksa import beda, kata_jarang, muat_pola, pola_istilah, tinjau, tinjau_judul, unsur
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -33,14 +33,23 @@ class Data(unittest.TestCase):
     def test_saran_kata_tidak_menunjuk_kata_yang_juga_ditandai(self):
         pilihan = muat_pilihan()
         for kata, (saran, kelas, _) in pilihan.items():
+            self.assertIn(kelas, {"padanan", "istilah", "ejaan", "resmi", "kaku"})
             for s in saran.lower().split(", "):
-                self.assertFalse(s in pilihan and pilihan[s][1] in ("jarang", "ejaan"), f"{kata} -> {s}")
+                self.assertFalse(s in pilihan and pilihan[s][1] in ("padanan", "ejaan"), f"{kata} -> {s}")
 
     def test_kelaziman(self):
         kamus = muat_frekuensi()
         self.assertEqual(label(kamus.get("efektif")), "lazim")
         self.assertEqual(label(kamus.get("mangkus")), "belum ada data")
         self.assertEqual(bentuk_dasar("tautannya", {"tautan": 1}), "tautan")
+
+    def test_sampel_dan_padanan_terpisah(self):
+        data = muat_frekuensi()
+        self.assertEqual(label(data["gawai"], "teks-film"), "tidak tercatat di sampel")
+        self.assertEqual(label(data["gawai"], "berita"), "cukup lazim")
+        self.assertEqual(label(data["jikalau"], "web"), "lazim")
+        self.assertEqual(label(data.get("mangkus"), "web"), "belum ada data")
+        self.assertEqual(jenis("Cara ini mangkus."), {"padanan"})
 
 
 class PolaKalimat(unittest.TestCase):
@@ -77,6 +86,31 @@ class PolaKalimat(unittest.TestCase):
     def test_cuplikan_menunjuk_ke_pola_yang_perlu_diperiksa(self):
         teks = "Ia berhenti untuk beristirahat.\nIa mencoba untuk berdiri."
         self.assertEqual([(b, c) for b, j, c, _ in tinjau(teks) if j == "kalke"], [(2, "mencoba untuk")])
+
+    def test_ungkapan_yang_wajar_dalam_konteks(self):
+        for teks in ("Bu, di mana loketnya?", "Di mana pun Anda berada, kabari kami.",
+                     "Saya belum tahu yang mana pilihanmu.", "Ketika datang ke sekolah, saya melihat Ibu.",
+                     "Toko tutup di akhir hari kerja.", "Peserta diharapkan hadir tepat waktu.",
+                     "Kamu tidak sendirian.", "Pagar sudah dibuka sehingga Anda bisa lewat.",
+                     "Bila Anda ingin menjamu kerabat, pesan tempat lebih dulu.",
+                     "Pameran dibuka pada 5—10 April.", "Alamat surel tercantum di formulir.",
+                     "Gunakan peramban di gawai Anda.", "Jikalau perlu, hubungi petugas."):
+            with self.subTest(teks=teks):
+                self.assertEqual(tinjau(teks), [])
+
+    def test_awalan_dan_pengulangan(self):
+        for kategori, tandai, lewatkan in (
+            ("ejaan", "Acara di tunda.", "Acara ditunda. Kami menunggu di luar."),
+            ("boros", "Silakan turun ke bawah.", "Ia turun ke bawah jembatan."),
+            ("boros", "Jumlahnya sekitar kurang lebih 40.", "Jumlahnya kurang lebih 40."),
+            ("boros", "Keduanya saling menolong satu sama lain.", "Keduanya saling menolong."),
+            ("boros", "Diskon hanya berlaku bagi anggota saja.", "Diskon hanya berlaku bagi anggota."),
+            ("kalke", "Usul itu tidak membuat akal.", "Usul itu tidak masuk akal."),
+            ("kalke", "Ia mengambil sebuah pandangan pada data.", "Ia mengambil keputusan."),
+        ):
+            with self.subTest(teks=tandai):
+                self.assertIn(kategori, jenis(tandai))
+                self.assertEqual(tinjau(lewatkan), [])
 
     def test_ambang_pengulangan(self):
         self.assertNotIn("ulang", jenis("Selain itu, tiketnya murah."))
@@ -163,6 +197,12 @@ class Judul(unittest.TestCase):
 
 
 class Makna(unittest.TestCase):
+    def test_istilah_proyek_persis_dan_urut(self):
+        pola = pola_istilah(["Rilis+", "Rilis", "Cek Data", "Rilis+"])
+        self.assertEqual(pola.findall("Rilis+ Cek Data rilis+ Rilisan Cek Dataku"), ["Rilis+", "Cek Data"])
+        self.assertEqual(list(beda("Rilis+ Cek Data", "Cek Data Rilis+", pola)), [("istilah-proyek", [], [])])
+        self.assertIn(("istilah-proyek", ["Cek Data"], []), list(beda("Cek Data Cek Data", "Cek Data", pola)))
+
     def test_status_berita_dan_keputusan(self):
         for awal, hasil in (("Jembatan diduga retak.", "Jembatan retak."),
                             ("Warga menduga jembatan retak.", "Jembatan retak."),
@@ -247,6 +287,26 @@ class Antarmuka(unittest.TestCase):
         r = self.jalankan("cek_kata.py", "luring", "offline")
         self.assertEqual(r.returncode, 0)
         self.assertIn("offline, tatap muka", r.stdout)
+
+    def test_cek_kata_per_ranah(self):
+        r = self.jalankan("cek_kata.py", "--ranah", "berita", "gawai", "gawainya", "mangkus")
+        self.assertEqual(r.returncode, 0)
+        self.assertIn("gawai | 11 | cukup lazim | istilah", r.stdout)
+        self.assertIn("gawainya (data untuk gawai)", r.stdout)
+        self.assertIn("mangkus | tidak masuk daftar | belum ada data | padanan", r.stdout)
+
+    def test_istilah_hanya_dilewati_saat_memeriksa_gaya(self):
+        args = ["periksa.py", "-", "--istilah", "Resiko Plus", "--istilah", "Mangkus+"]
+        self.assertEqual(self.jalankan(*args, masukan="Resiko Plus. Mangkus+.").returncode, 0)
+        r = self.jalankan(*args, masukan="Resiko Plus. Ada resiko.")
+        self.assertIn("ejaan | resiko |", r.stdout)
+        with tempfile.TemporaryDirectory() as d:
+            asal = Path(d) / "asal.md"
+            asal.write_text("Resiko Plus.", encoding="utf-8")
+            r = self.jalankan(*args, "--asal", asal, "--tanpa-cuplikan", masukan="Risiko Plus.")
+            self.assertEqual(r.returncode, 1)
+            self.assertIn("istilah-proyek", r.stdout)
+            self.assertNotIn("Plus", r.stdout)
 
 
 if __name__ == "__main__":

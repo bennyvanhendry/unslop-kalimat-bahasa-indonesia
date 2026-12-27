@@ -59,7 +59,7 @@ Python 3.9 atau lebih baru, tanpa pustaka tambahan, tanpa jaringan. Berkasnya ha
 
 ```sh
 python3 scripts/periksa.py naskah.md
-python3 scripts/periksa.py hasil.md --asal awal.md
+python3 scripts/periksa.py hasil.md --asal awal.md --istilah "Cek Data" --istilah "Rilis+"
 python3 scripts/periksa.py caption.txt --ragam santai
 python3 scripts/periksa.py judul.txt --judul
 ```
@@ -70,12 +70,18 @@ python3 scripts/periksa.py judul.txt --judul
 | kalke | kemungkinan tiruan bahasa Inggris |
 | ulang | frasa yang terlalu sering dalam satu naskah |
 | boros | bisa dipendekkan tanpa mengubah arti |
-| jarang, ejaan, kaku | pilihan atau bentuk kata |
+| ejaan | ejaan yang perlu diperiksa untuk tulisan baku |
+| padanan, kaku, resmi | pilihan kata yang mungkin lebih sesuai untuk pembaca |
 | irama, penutup | panjang kalimat, pembuka berulang, penutup kosong |
 | sapaan | sapaan atau kata ganti bercampur |
 | tanda | tanda baca |
 | judul, klaim | hanya dengan `--judul` |
 
-Dengan `--asal`, alat ini membandingkan angka, kutipan, tautan, variabel, dan kata yang menandai batas, status, sumber, sebab, atau tujuan. Cek misalnya apakah “diusulkan” berubah menjadi “disetujui” atau “karena” muncul tanpa dukungan bahan. `--ragam resmi` tidak menandai kata resmi. `--kata-jarang` menampilkan kata yang sangat jarang muncul atau belum tercatat dalam data. `--tanpa-cuplikan` tidak mencetak potongan naskah.
+Dengan `--asal`, alat ini membandingkan angka, kutipan, tautan, variabel, dan kata yang menandai batas, status, sumber, sebab, atau tujuan. Cek misalnya apakah “diusulkan” berubah menjadi “disetujui” atau “karena” muncul tanpa dukungan bahan.
+
+- Ulangi `--istilah` untuk setiap nama atau frasa yang perlu dipertahankan. Huruf besar dan kecil harus sama. Alat melewati istilah itu saat memeriksa gaya. Dengan `--asal`, alat juga melaporkan perubahan jumlah atau urutannya.
+- Pilih `--ragam santai` untuk meninjau kata yang terasa resmi di obrolan. Pilih `--ragam resmi` untuk melewati saran berlabel *kaku* dan *resmi*. Tanpa opsi ini, alat memakai ragam umum.
+- `--kata-jarang` menampilkan sebagian kata yang sangat jarang muncul atau belum tercatat dalam data. Istilah bidang seperti “peramban” bisa diperiksa terpisah dengan `python3 scripts/cek_kata.py peramban browser`.
+- `--tanpa-cuplikan` menyembunyikan kutipan naskah, daftar kata, dan rincian perubahan.
 
 Tanda bukan vonis. Alat ini tidak tahu siapa mengirim laporan kepada siapa, dan tidak bisa menilai apakah sebuah kalimat enak dibaca. Kode keluar 0 berarti tidak ada tanda, 1 ada yang perlu dilihat, 2 berkasnya bermasalah.

@@ -55,7 +55,8 @@ BARIS_BUKAN_PROSA = re.compile(r"^\s*(?:#|[-*•|>]|\d+[.)]\s)")
 HARAPAN = re.compile(r"\b(?:semoga|diharapkan|berharap|mari|yuk|ayo|masa depan|saatnya|sekarang giliran\w*)\b", re.I)
 PEPATAH = re.compile(r"^[A-Z][\w-]*(?: [\w-]+){1,2}, [\w-]+(?: [\w-]+){1,3}[.!]$")
 BERTIGA = re.compile(r"(?<!, )\b[\w-]+(?: [\w-]+){0,5}, (?!dan |atau |serta )[\w-]+(?: [\w-]+){0,5},? (?:dan|atau|serta) ")
-BUKAN_AKHIRAN_MU = {"bertemu", "ketemu", "menemu", "jamu", "tamu", "ilmu", "temu", "semu", "jemu", "ramu", "bumbu"}
+BUKAN_AKHIRAN_MU = {"bertemu", "ketemu", "menemu", "jamu", "menjamu", "tamu", "bertamu", "ilmu", "berilmu",
+                     "temu", "semu", "jemu", "ramu", "meramu", "tamu-tamu"}
 SAPAAN = {
     "Anda": re.compile(r"\banda\b", re.I),
     "kamu": re.compile(r"\bkamu\b", re.I),
@@ -129,6 +130,7 @@ def awal_kalimat(teks, posisi):
 
 def tandai_kata(teks, pilihan, ragam):
     dilewati = {"resmi": {"kaku", "resmi"}, "umum": {"resmi"}, "santai": set()}[ragam]
+    dilewati.add("istilah")
     sudah = {}
     for cocok in KATA.finditer(teks):
         mentah = cocok.group(0)
@@ -145,7 +147,10 @@ def tandai_kata(teks, pilihan, ragam):
         sudah.setdefault(kunci, [nomor_baris(teks, cocok.start()), isi, 0])[2] += 1
     for kata, (baris, (saran, jenis, catatan), jumlah) in sudah.items():
         kali = f" ({jumlah} kali)" if jumlah > 1 else ""
-        yield baris, jenis, kata + kali, f"Coba: {saran}." + (f" Catatan: {catatan}." if catatan else "")
+        pesan = f"Bentuk bakunya “{saran}”." if jenis == "ejaan" else f"Pilihan lain: {saran}."
+        if catatan:
+            pesan += " " + catatan[0].upper() + catatan[1:] + "."
+        yield baris, jenis, kata + kali, pesan
 
 
 def kalimat_prosa(teks):
@@ -217,7 +222,7 @@ def tinjau_judul(teks):
     for nomor, judul in daftar:
         n = len(judul.split())
         if n > 12 or len(judul) > 80:
-            yield nomor, "judul", cuplik(judul, 45), f"{n} kata, {len(judul)} karakter. Judul berita Indonesia umumnya 6 sampai 10 kata."
+            yield nomor, "judul", cuplik(judul, 45), f"{n} kata, {len(judul)} karakter. Cek batas ruang dan pertahankan informasi utama."
         klaim = KLAIM_JUDUL.search(judul)
         if klaim:
             yield nomor, "klaim", klaim.group(0), "Perlu bukti, atau ganti dengan isi yang sebenarnya."
@@ -243,9 +248,12 @@ def unsur(teks):
     return hasil
 
 
-def beda(asal, hasil):
+def beda(asal, hasil, istilah=None):
     """Kelompok unsur yang isi atau urutannya berubah: (nama, yang hilang, yang baru)."""
     lama, baru = unsur(asal), unsur(hasil)
+    if istilah:
+        lama["istilah-proyek"] = istilah.findall(asal)
+        baru["istilah-proyek"] = istilah.findall(hasil)
     for nama in lama:
         if lama[nama] != baru[nama]:
             a, b = Counter(lama[nama]), Counter(baru[nama])
@@ -266,11 +274,20 @@ def baca(jalur):
     return sys.stdin.read() if str(jalur) == "-" else Path(jalur).read_text(encoding="utf-8-sig")
 
 
+def pola_istilah(daftar):
+    """Cocokkan istilah proyek secara harfiah, termasuk kapital dan tanda baca."""
+    pilihan = sorted({s.strip() for s in daftar if s.strip()}, key=len, reverse=True)
+    if pilihan:
+        return re.compile(r"(?<!\w)(?:" + "|".join(map(re.escape, pilihan)) + r")(?!\w)")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("naskah", help="Berkas teks UTF-8, atau - untuk membaca masukan standar")
     parser.add_argument("--asal", help="Naskah asal, untuk mencocokkan fakta sebelum dan sesudah disunting")
     parser.add_argument("--ragam", choices=("santai", "umum", "resmi"), default="umum")
+    parser.add_argument("--istilah", action="append", default=[], metavar="TEKS",
+                        help="Pertahankan nama atau frasa proyek persis seperti ini. Bisa diulang.")
     parser.add_argument("--judul", action="store_true", help="Baca setiap baris sebagai judul atau hook")
     parser.add_argument("--kata-jarang", action="store_true", help="Tampilkan juga kata yang jarang muncul atau tidak tercatat dalam data")
     parser.add_argument("--tanpa-cuplikan", action="store_true", help="Jangan cetak potongan naskah")
@@ -282,14 +299,17 @@ def main():
         print("Berkas tidak terbaca. Periksa jalur, izin baca, dan format UTF-8.", file=sys.stderr)
         return 2
 
-    temuan = tinjau(teks, args.ragam) + (list(tinjau_judul(teks)) if args.judul else [])
+    istilah = pola_istilah(args.istilah)
+    # Abaikan istilah dalam penilaian gaya saja. Bandingkan naskah asli saat memeriksa fakta.
+    gaya = istilah.sub(kosongkan, teks) if istilah else teks
+    temuan = tinjau(gaya, args.ragam) + (list(tinjau_judul(gaya)) if args.judul else [])
     for baris, jenis, cuplikan, saran in temuan:
         print(f"Baris {baris} | {jenis} | " + ("" if args.tanpa_cuplikan else f"{cuplikan} | ") + saran)
     if args.kata_jarang and not args.tanpa_cuplikan:
-        jarang = kata_jarang(teks)
+        jarang = kata_jarang(gaya)
         if jarang:
             print("Kata yang jarang muncul atau tidak tercatat dalam data: " + ", ".join(jarang))
-    perubahan = list(beda(asal, teks)) if asal is not None else []
+    perubahan = list(beda(asal, teks, istilah)) if asal is not None else []
     for nama, hilang, muncul in perubahan:
         rincian = ""
         if not args.tanpa_cuplikan:

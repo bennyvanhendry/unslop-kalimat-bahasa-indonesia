@@ -1,54 +1,54 @@
 # kata	pakai	jenis	catatan
-# jenis: jarang = baku tetapi jarang dipakai; ejaan = bentuk tidak baku; kaku = ada kata yang lebih sehari-hari; resmi = wajar di naskah resmi, kaku di tulisan santai
-mangkus	efektif, manjur	jarang	
-sangkil	efisien, hemat	jarang	
-pranala	tautan, link	jarang	
-peladen	server	jarang	
-peramban	browser	jarang	
-tetikus	mouse	jarang	
-siniar	podcast	jarang	
-takarir	caption, keterangan foto, teks film	jarang	
-jenama	merek	jarang	
-pemengaruh	influencer	jarang	
-galat	kesalahan, error	jarang	wajar di tulisan statistik
-saltik	salah ketik	jarang	
-narahubung	kontak	jarang	masih wajar di poster acara
-luring	offline, tatap muka, tanpa internet	jarang	"tatap muka" hanya jika orangnya bertemu langsung
-surel	email	jarang	
-swafoto	selfie, foto sendiri	jarang	
-gawai	perangkat, ponsel	jarang	pilih "ponsel" hanya jika perangkatnya memang telepon genggam
-pratayang	pratinjau, preview	jarang	
-senarai	daftar	jarang	
-nirkabel	tanpa kabel, wireless	jarang	wajar di spesifikasi produk
-kudapan	camilan	jarang	
-penganan	makanan, kue	jarang	
-pramuniaga	penjaga toko	jarang	
-linimasa	urutan peristiwa	jarang	untuk media sosial, ikuti nama fitur yang tampil di aplikasi
-nawala	newsletter, buletin	jarang	
-tembolok	cache	jarang	
-pelantar	platform	jarang	
-pelantang	pengeras suara, mikrofon	jarang	
-derau	bising, gangguan suara	jarang	
-merisak	merundung, mengganggu	jarang	
-sintas	bertahan	jarang	
-lema	kata, entri	jarang	
-menganggit	menyusun, mengarang	jarang	
-mafhum	paham, maklum	jarang	
-bestari	cerdas, pintar	jarang	
-jemawa	sombong	jarang	
-adiluhung	luhur, indah	jarang	
-tatkala	ketika, saat	jarang	
-jikalau	kalau, jika	jarang	
-bilamana	kalau, jika	jarang	
-manakala	ketika, kalau	jarang	
-niscaya	pasti	jarang	
-acapkali	sering	jarang	
-kerapkali	sering	jarang	
-syahdan	(langsung ceritanya)	jarang	
-bersua	bertemu	jarang	
-pemutakhiran	pembaruan	jarang	
-memutakhirkan	memperbarui	jarang	
-cenderamata	suvenir, oleh-oleh	jarang	
+# padanan = pilihan penyunting, istilah = cek konteks bidang, ejaan = ejaan baku, kaku dan resmi = saran menurut ragam
+mangkus	efektif	padanan
+sangkil	efisien	padanan
+pranala	tautan, link	padanan
+peladen	server	padanan
+peramban	browser	istilah	ikuti istilah di aplikasi dan panduan pengguna
+tetikus	mouse	padanan
+siniar	podcast	istilah	ikuti sebutan yang dipakai penerbit acara
+takarir	teks dialog, keterangan unggahan	istilah	bedakan teks dialog dari keterangan unggahan
+jenama	merek	padanan
+pemengaruh	influencer	padanan
+galat	kesalahan, error	istilah	pertahankan untuk besaran statistik atau istilah teknis
+saltik	salah ketik	padanan
+narahubung	kontak	istilah	lazim pada pengumuman dan poster acara
+luring	offline, tatap muka, tanpa internet	istilah	pilih “tatap muka” hanya untuk pertemuan langsung
+surel	email	istilah	gunakan istilah yang tertera di formulir
+swafoto	selfie	istilah	ikuti petunjuk verifikasi identitas yang berlaku
+gawai	perangkat, ponsel	istilah	hanya gunakan “ponsel” jika perangkatnya memang telepon genggam
+pratayang	pratinjau, preview	padanan
+senarai	daftar	padanan
+nirkabel	tanpa kabel, wireless	istilah	pertahankan dalam spesifikasi perangkat
+kudapan	camilan	padanan
+penganan	makanan, kue	padanan
+pramuniaga	penjaga toko	istilah	sesuaikan dengan nama jabatan yang sebenarnya
+linimasa	urutan peristiwa	istilah	untuk aplikasi, ikuti nama fitur yang sebenarnya
+nawala	newsletter, buletin	padanan
+tembolok	cache	istilah	gunakan “cache” hanya untuk penyimpanan sementara di perangkat
+pelantar	platform	padanan
+pelantang	pengeras suara, mikrofon	istilah	pastikan jenis alatnya sebelum mengganti istilah
+derau	bising, gangguan suara	istilah	pastikan apakah yang dimaksud gangguan suara atau sinyal
+merisak	merundung	padanan	jangan mengurangi kesan beratnya tindakan
+sintas	bertahan hidup	padanan
+lema	kata, entri	istilah	dalam kamus, lema bisa berupa gabungan kata
+menganggit	menyusun, mengarang	padanan	sesuaikan dengan jenis karya
+mafhum	paham, maklum	padanan
+bestari	cerdas, pintar	padanan
+jemawa	sombong	padanan
+adiluhung	luhur, indah	padanan
+tatkala	ketika, saat	padanan
+jikalau	kalau, jika	resmi	jika menyatakan syarat
+bilamana	kalau, jika	padanan	bila menanyakan waktu, gunakan “kapan”
+manakala	ketika, kalau	padanan
+niscaya	pasti	padanan
+acapkali	sering	padanan
+kerapkali	sering	padanan
+syahdan	boleh dihilangkan jika tidak diperlukan dalam cerita	padanan	pertahankan jika sesuai dengan gaya pencerita
+bersua	bertemu	padanan
+pemutakhiran	pembaruan	istilah	jaga nama kegiatan resmi atau fitur
+memutakhirkan	memperbarui	padanan
+cenderamata	suvenir	padanan	pertahankan jika sesuai dengan ragam tulisan
 resiko	risiko	ejaan	
 aktifitas	aktivitas	ejaan	
 kreatifitas	kreativitas	ejaan	
