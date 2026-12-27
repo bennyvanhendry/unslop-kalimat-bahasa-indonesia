@@ -20,10 +20,10 @@ description: >-
 Tentukan apa yang perlu dipahami atau bisa dilakukan peserta setelah membaca. Cek jenjang, istilah kurikulum, tujuan belajar, serta bagian yang terlihat saat peserta menjawab. Gunakan bahasa yang dikenal peserta tanpa menyederhanakan konsep sampai keliru.
 
 - **Materi.** Mulai dari kesulitan yang sedang dihadapi peserta. Beri gambaran konkret, kenalkan istilah, lalu tunjukkan cara memeriksa pemahaman. Tandai contoh rekaan dengan “misalnya”. Sebut batas perumpamaan bila bisa menyesatkan.
-- **Soal.** Baca pengantar, gambar, pertanyaan, dan pilihan sebagai satu kesatuan. Pertahankan logika, tingkat kesulitan, kata pembatas, dan bentuk salah yang memang diuji. Jangan menyisipkan petunjuk jawaban atau menyeragamkan pilihan yang sengaja berbeda.
+- **Soal.** Baca pengantar, gambar, pertanyaan, dan pilihan sebagai satu kesatuan. Pertahankan logika, tingkat kesulitan, kata pembatas, dan kesalahan yang memang harus ditemukan peserta. Jangan menyisipkan petunjuk jawaban atau menyeragamkan pilihan yang sengaja berbeda.
 - **Pembahasan.** Tunjukkan alasan yang bisa diuji. Hubungkan tiap langkah dengan data yang tersedia. Jika pilihan diacak, rujuk isinya. Bedakan cara menyingkirkan pilihan dari cara memastikan hasil.
 - **Audit.** Jika diminta memeriksa isi, selesaikan persoalan secara mandiri dan bandingkan hasilnya. Bila tugas hanya memperbaiki bahasa, pertahankan kunci dan bobot. Ikuti batas akses dan kerahasiaan proyek.
 
-> Misalnya, siswa bingung membedakan keliling dan luas. “Kalau kamu memasang pita di sepanjang tepi kartu, panjang pita yang diperlukan sama dengan keliling kartu. Kalau kamu menutupi seluruh permukaan kartu dengan kertas, yang perlu dihitung adalah luasnya.”
+> Misalnya, siswa bingung membedakan keliling dan luas. “Kalau kamu memasang pita di sepanjang tepi kartu, panjang pita yang diperlukan sama dengan keliling kartu. Kalau kamu ingin menutupi sisi depan kartu dengan kertas, hitung luas sisi itu.”
 
 Periksa istilah, satuan, rujukan tabel, dan bagian yang belum tersedia. Jangan menebak isi gambar yang hilang. Saat melaporkan hasil pemeriksaan bahan privat, gunakan kategori dan hitungan temuan saja.

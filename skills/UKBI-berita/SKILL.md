@@ -22,7 +22,7 @@ Tentukan kabar terbarunya dan siapa yang terdampak. Apa yang benar-benar terjadi
 ## Periksa bahan liputan
 
 - Cocokkan setiap pernyataan penting dengan sumber dan waktunya. Bedakan tanggal kejadian, waktu wawancara, dan waktu terbit. Jangan menebak tanggal dari “kemarin” tanpa tanggal acuan.
-- Jaga kata yang menentukan status, seperti “diduga”, “mengusulkan”, “menargetkan”, dan “belum”. Pindahkan pembatas itu ke judul jika tanpa pembatas pembaca bisa salah paham.
+- Jaga kata yang menentukan status, seperti “diduga”, “mengusulkan”, “menargetkan”, dan “belum”. Sertakan kata itu juga di judul jika pembaca bisa salah paham tanpanya.
 - Salin kutipan langsung persis. Untuk merapikan ucapan, gunakan tuturan tidak langsung dan sebutkan penuturnya. Ringkasan wawancara tidak boleh dijadikan kutipan langsung.
 - Jika dua sumber berbeda, sebutkan kedua versi beserta sumbernya atau minta konfirmasi bila pokok beritanya belum jelas. Jangan menulis “belum merespons” tanpa catatan upaya konfirmasi. Jangan mengaku mewawancarai narasumber.
 
@@ -34,7 +34,7 @@ Dahulukan fakta baru yang paling berguna. Pilih unsur siapa, apa, tempat, dan wa
 >
 > **Dinas Perhubungan Usulkan Tambahan Dua Perjalanan Bus Malam**
 >
-> Dinas Perhubungan mengusulkan tambahan dua perjalanan bus malam rute Pasar Baru dalam rapat Senin.
+> Dalam rapat hari Senin, Dinas Perhubungan mengusulkan dua perjalanan tambahan untuk bus malam rute Pasar Baru.
 >
 > Kepala dinas mengatakan, “Kami masih menunggu persetujuan.”
 

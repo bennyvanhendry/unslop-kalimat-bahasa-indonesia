@@ -26,6 +26,6 @@ Cari tahu apa yang sudah tampak pada foto atau video dan apa yang perlu ditambah
 
 > Bahan unggahan komunitas baca. Foto rak yang baru dipasang di balai warga. Buku sumbangan bisa mulai ditaruh hari Minggu.
 >
-> Rak buku di balai warga sudah terpasang. Mulai Minggu, buku yang ingin disumbangkan bisa langsung ditaruh di sana.
+> Mulai hari Minggu, buku sumbangan bisa ditaruh di rak baru di balai warga.
 
-Periksa apakah kalimat pertama sudah menyampaikan alasan orang membaca lanjut. Sesuaikan panjang dengan tempat unggahan. Pertahankan nama akun dan tagar wajib. Jangan memaksakan ajakan, emoji, atau pertanyaan penutup.
+Cek apakah pembaca sudah menangkap inti kabar atau awal ceritanya dari kalimat pertama. Sesuaikan panjang dengan tempat unggahan. Pertahankan nama akun dan tagar wajib. Jangan memaksakan ajakan, emoji, atau pertanyaan penutup.

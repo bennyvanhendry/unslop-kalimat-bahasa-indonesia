@@ -17,7 +17,7 @@ description: >-
 
 <!-- Akhir panduan bersama dari SKILL.md. Perbarui dengan scripts/sinkron.py. -->
 
-Periksa periode, unit kerja, tujuan laporan, dan format yang berlaku di proyek. Pimpinan yang hendak mengambil keputusan perlu tahu apa yang masih terbuka. Pelaksana perlu tahu siapa mengerjakan apa dan kapan. Pilih urutan yang membantu penerima tersebut.
+Periksa periode, unit kerja, tujuan laporan, dan format yang berlaku di proyek. Pimpinan perlu tahu apa yang belum diputuskan. Pelaksana perlu tahu siapa mengerjakan apa dan kapan. Dahulukan informasi yang paling dibutuhkan pembaca.
 
 1. Kelompokkan catatan menurut pokok bahasan. Pisahkan kejadian yang diamati, pendapat peserta, usulan, keputusan, dan pekerjaan yang sudah selesai. “Diminta” belum berarti “menyanggupi”.
 2. Sebut penanggung jawab, penerima, dan tenggat hanya bila tersedia. Jangan menugasi orang yang sekadar mengusulkan. Bedakan target dari realisasi dan tanggal rapat dari tanggal pelaksanaan.

@@ -36,12 +36,12 @@ Dahulukan jawaban yang paling memengaruhi keputusan. Hubungkan fitur dengan manf
 Kenali fungsi tiap bagian sebelum menerjemahkan. Mana yang menyebut masalah pembeli, menunjukkan bukti, menjelaskan manfaat, atau mengajak bertindak? Tutup teks asal, sampaikan maksudnya seperti saat menjawab calon pembeli, lalu cek kembali semua janji dan batasnya.
 
 - Dalam iklan, “Join …” sering menggabungkan jumlah pengguna dan ajakan. Pisahkan keduanya. Contoh untuk “Join 500 shops already using Kasir Kecil. Try it today.” bisa berbunyi “Sudah ada 500 toko yang memakai Kasir Kecil. Coba hari ini.” Jika memang mengundang orang menjadi anggota komunitas, kata “bergabung” tepat.
-- Baca rangkaian kata kerja. “Mulai membangun kebiasaan untuk melakukan pencatatan” bisa menjadi “mulai rutin mencatat”. Pertahankan kata yang menjelaskan apakah orang baru mencoba atau sudah rutin.
+- Baca rangkaian kata kerja. “Mulai membangun kebiasaan untuk melakukan pencatatan” bisa menjadi “mulai membiasakan diri mencatat”. Pertahankan kata yang menjelaskan apakah orang baru mencoba atau sudah rutin.
 - Hindari jaminan yang tidak ada di bahan. “Pantau perkembangan penjualan” tidak menjanjikan bahwa penjualan pasti naik. “Gratis untuk memulai” tidak menjamin layanan gratis selamanya.
 
 ## Sesuaikan dengan tempatnya
 
-Di iklan pendek, pilih satu alasan yang kuat dan satu tindakan yang tersedia. Di halaman produk, dekatkan rincian dan syarat dengan harga. Di WhatsApp, jawab kebutuhan penerima dan beri cara membalas yang jelas. Untuk video, sebutkan bagian yang bisa diperlihatkan bila diminta. Jangan memaksakan sapaan akrab, tagar, atau ajakan membeli pada materi perkenalan.
+Di iklan pendek, pilih satu alasan yang kuat dan satu tindakan yang tersedia. Di halaman produk, cantumkan rincian dan syarat di dekat harga. Di WhatsApp, jawab kebutuhan penerima dan beri cara membalas yang jelas. Untuk video, sebutkan bagian yang bisa diperlihatkan bila diminta. Jangan memaksakan sapaan akrab, tagar, atau ajakan membeli pada materi perkenalan.
 
 > Bahan toko roti. Paket isi empat roti cokelat seharga Rp32.000. Pesan lewat WhatsApp paling lambat Jumat pukul 16.00. Ambil di toko hari Sabtu.
 >

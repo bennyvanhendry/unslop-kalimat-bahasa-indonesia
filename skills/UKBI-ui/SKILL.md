@@ -30,8 +30,8 @@ Baca keterangan layar dan teks di sekitarnya. Tentukan apa yang baru dilakukan p
 | Hasilnya sudah dikonfirmasi | Alamat tersimpan. |
 | Status belum diketahui | Belum bisa dipastikan apakah alamat sudah tersimpan. |
 
-- Pilih tombol dengan membaca tindakannya. “Lihat pesanan” membuka rincian. “Pesan sekarang” membuat pesanan. Untuk tindakan permanen, sebut objek, akibat, dan pilihan untuk membatalkan bila tersedia.
-- Untuk kesalahan, sebut apa yang perlu diperbaiki dan caranya jika diketahui. “Masukkan 6 digit kode” lebih membantu daripada “Input tidak valid”. Jangan menjanjikan data aman, menyalahkan koneksi, atau menyuruh membayar lagi saat status pembayaran belum jelas.
+- Sesuaikan tulisan pada tombol dengan apa yang terjadi saat tombol ditekan. “Lihat pesanan” membuka rincian. “Pesan sekarang” membuat pesanan. Untuk tindakan permanen, sebut objek, akibat, dan pilihan untuk membatalkan bila tersedia.
+- Untuk kesalahan, sebut apa yang perlu diperbaiki dan caranya jika diketahui. “Masukkan kode 6 digit” lebih membantu daripada “Input tidak valid”. Jangan menjanjikan data aman, menyalahkan koneksi, atau menyuruh membayar lagi saat status pembayaran belum jelas.
 - Di notifikasi, letakkan kabar utama di depan. Untuk petunjuk formulir, jelaskan syarat sebelum pengguna mengirim. Hindari pengulangan antara judul, isi, dan tombol.
 - Gunakan bahasa yang tenang. Hilangkan “Anda” atau “kamu” kalau acuannya jelas. Jangan mengganti istilah yang sama dengan sinonim hanya demi variasi.
 - Sebut benda yang dikenal pengguna. Kalau catatan gagal disimpan tetapi teksnya masih terlihat, “Catatan belum tersimpan. Teks yang kamu ketik masih ada.” lebih jelas daripada “Isianmu tetap tersedia.” Jangan menyalin catatan teknis seperti “penyebab belum diketahui” ke layar.
@@ -40,7 +40,7 @@ Baca keterangan layar dan teks di sekitarnya. Tentukan apa yang baru dilakukan p
 
 Ubah hanya nilai yang tampil kepada pengguna. Pertahankan kunci, tipe nilai, ID, tautan, tag, urutan penanda posisi tanpa nomor, bentuk dan jumlah variabel seperti `{{nama}}`, `%s`, `{jumlah}`. Jaga sintaks ICU, karakter khusus, dan baris baru. Coba baca dengan angka nol, satu, banyak, serta nama panjang. Hitung panjang jika ada batas. Bila batas bertabrakan dengan makna penting, minta keputusan tentang ruang yang tersedia.
 
-Misalnya, pengguna menghapus foto dari album, tetapi fotonya tetap di galeri. Tombol harus menyebutkan batas tindakan itu.
+Misalnya, pengguna menghapus foto dari album, tetapi fotonya tetap di galeri. Jelaskan perbedaan ini dalam dialog konfirmasi. Jika tombol tampil sendiri, gunakan “Keluarkan dari album”.
 
 ```json
 {"title":"Keluarkan foto dari album?","body":"Foto tetap ada di galeri.","confirm":"Keluarkan","cancel":"Batal"}

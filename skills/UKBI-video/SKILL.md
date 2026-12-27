@@ -36,6 +36,6 @@ Contoh usulan video untuk penumpang. Bahan menyebut bus rute 3 pindah ke peron 5
 | --- | --- | --- | --- |
 | 0 sampai 4 detik | Papan rute 3 | Naik bus rute tiga? | Rute 3 pindah peron |
 | 4 sampai 9 detik | Arah menuju peron 5 | Mulai Senin, tunggu di peron lima. | Mulai Senin · Peron 5 |
-| 9 sampai 12 detik | Papan rute lain | Rute lain tetap seperti biasa. | Rute lain tetap |
+| 9 sampai 12 detik | Papan rute lain | Bus lain tetap di peron semula. | Rute lain di peron semula |
 
-Untuk naskah lengkap, gunakan tabel bila membantu dan belum ada format yang ditentukan. Periksa durasi tiap adegan, waktu membaca teks, jeda, dan totalnya. Baca narasi dengan bahasa sehari-hari sesuai pembicara. Jangan menjanjikan durasi persis tanpa rekaman. Akhiri ketika tujuan tercapai. Ajakan mengikuti akun atau membeli hanya muncul bila sesuai tujuan pengguna.
+Untuk naskah lengkap, gunakan tabel bila membantu dan belum ada format yang ditentukan. Periksa durasi tiap adegan, waktu membaca teks, jeda, dan totalnya. Baca narasinya keras-keras. Apakah pilihan katanya sesuai dengan cara penutur berbicara? Jangan menjanjikan durasi persis tanpa rekaman. Akhiri ketika tujuan tercapai. Ajakan mengikuti akun atau membeli hanya muncul bila sesuai tujuan pengguna.

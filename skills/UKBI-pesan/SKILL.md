@@ -17,15 +17,15 @@ description: >-
 
 <!-- Akhir panduan bersama dari SKILL.md. Perbarui dengan scripts/sinkron.py. -->
 
-Baca percakapan sebelumnya jika tersedia. Bedakan suara orang yang memberi tugas dari suara pengirim pesan. Cari tahu apakah penerima perlu tahu sesuatu, memberi jawaban, atau melakukan tindakan. Gunakan sapaan yang sudah dipakai. Bila tidak jelas, langsung sampaikan kabarnya dengan sopan. Jangan menebak umur, agama, atau keakraban.
+Baca percakapan sebelumnya jika tersedia. Sesuaikan gaya bahasa dengan orang yang akan mengirim pesan. Caranya berbicara bisa berbeda dari orang yang meminta bantuan. Cari tahu apakah penerima perlu tahu sesuatu, memberi jawaban, atau melakukan tindakan. Gunakan sapaan yang sudah dipakai. Bila tidak jelas, langsung sampaikan kabarnya dengan sopan. Jangan menebak umur, agama, atau keakraban.
 
 - **Chat layanan.** Jawab pertanyaan terakhir lebih dahulu. Baca ulang dari sisi penerima. Kalau ia bertanya kapan barang sampai dan yang diketahui hanya waktu pengiriman, jelaskan batas informasi itu.
 - **Keluhan.** Sebut masalahnya dengan kata sendiri. Minta maaf bila sesuai, lalu jelaskan tindakan yang benar-benar sudah dilakukan atau pilihan yang tersedia. Hindari alasan berbelit dan janji di luar kewenangan pengirim. Jangan memuat data pribadi dalam balasan publik.
-- **Email atau surat.** Isi subjek dengan urusan utamanya. Sebut permintaan, penerima tindakan, dan tenggat di awal. Beri alasan seperlunya. Ikuti format lembaga jika ada.
+- **Email atau surat.** Isi subjek dengan urusan utamanya. Sampaikan di awal siapa yang diminta melakukan apa dan kapan batas waktunya. Beri alasan seperlunya. Ikuti format lembaga jika ada.
 - **Pengumuman.** Sebut siapa yang terdampak, perubahan, waktu, dan apa yang perlu dilakukan. Bedakan permintaan dan kewajiban. Sertakan saluran bantuan jika ada di bahan.
 
 > Pesanan Pak Hadi terlambat. Toko baru bisa mengirim besok pagi dan belum tahu waktu tibanya.
 >
-> Pak Hadi, maaf, pesanannya terlambat. Besok pagi baru bisa kami kirim. Kami belum bisa memastikan kapan paketnya sampai.
+> Maaf, Pak Hadi. Pesanannya terlambat. Kami baru bisa mengirimnya besok pagi. Kami belum bisa memastikan kapan paketnya sampai.
 
 Tetap hangat tanpa mengulang sapaan di setiap kalimat. Periksa kembali “kami” dan “kita”, tanggal, nama, serta perbedaan antara komitmen pengirim dan harapannya. Serahkan pesan siap salin. Jangan mengirimkannya atas nama pengguna.

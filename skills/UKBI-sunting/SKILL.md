@@ -23,8 +23,8 @@ Tentukan batas perubahan sebelum menyentuh teks. Jika hanya ejaan atau tanda bac
 
 - Baca kalimat di sekitarnya. “Sudah selesai?” bisa menanyakan pekerjaan atau memastikan orang sudah selesai memakai sesuatu. Sebut objeknya bila rujukannya kabur. Tanyakan bila pilihan tafsir akan mengubah tanggung jawab atau tindakan.
 - Susun ulang dari maksudnya. Dahulukan hal yang sedang ditanyakan. “Kami telah melakukan pengecekan terhadap pesanan tersebut” bisa menjadi “Pesanannya sudah kami periksa” dalam balasan toko.
-- Pilih kata yang berpasangan wajar dengan objeknya. Orang makan nasi, mesin memakai listrik, kendaraan menghabiskan bahan bakar. Jangan mengganti istilah bidang, kutipan langsung, atau nama resmi secara otomatis.
-- Bedakan kata yang benar-benar berlebihan dari kata yang membawa sikap atau maksud. “Ia berhenti untuk merokok” berarti ia menghentikan kegiatan lain. “Ia berhenti merokok” berarti ia tidak merokok lagi.
+- Pilih kata yang berpasangan wajar dengan objeknya. “Mobil ini memakai bensin” menjelaskan jenis bahan bakar. “Mobil ini menghabiskan lima liter bensin” menjelaskan jumlah yang terpakai. Jangan mengganti istilah bidang, kutipan langsung, atau nama resmi secara otomatis.
+- Bedakan kata yang benar-benar berlebihan dari kata yang membawa sikap atau maksud. “Ia berhenti untuk merokok” berarti ia menghentikan kegiatan lain. Dalam “Ia berhenti merokok”, kegiatan yang dihentikan adalah merokok. Lihat konteksnya untuk mengetahui apakah ia berhenti sejenak atau meninggalkan kebiasaan itu.
 - Pertahankan penanda ketidakpastian, syarat, larangan, jumlah, satuan, dan tingkat kesopanan. “Paling lambat Jumat” masih mencakup Jumat. “Sebelum Jumat” tidak.
 
 Cocokkan hasil dengan naskah asal dalam dua arah. Apakah ada yang hilang? Apakah pembaca kini bisa menyimpulkan sesuatu yang sebelumnya tidak dinyatakan? Pertahankan ragam penulis dan kembalikan hanya bagian yang diminta. Kalimat yang sudah tepat boleh dibiarkan.

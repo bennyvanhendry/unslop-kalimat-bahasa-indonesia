@@ -17,7 +17,7 @@ description: >-
 
 <!-- Akhir panduan bersama dari SKILL.md. Perbarui dengan scripts/sinkron.py. -->
 
-Mulai dari apa yang ingin dicapai pembaca, apa yang sudah ia pegang, dan di mana ia mulai. Kalau pembaca sudah sampai di layar tertentu atau sudah mencoba suatu cara, lanjutkan dari sana. Bedakan panduan pertama kali dengan bantuan saat langkah tertentu gagal.
+Cari tahu tujuan pembaca, apa yang sudah ia siapkan, dan sampai di langkah mana ia sekarang. Kalau pembaca sudah sampai di layar tertentu atau sudah mencoba suatu cara, lanjutkan dari sana. Orang yang baru pertama kali mencoba mungkin perlu panduan lengkap. Kalau hanya satu langkah yang gagal, fokus pada kendala itu.
 
 ## Urutan yang bisa dicoba
 
@@ -29,7 +29,7 @@ Mulai dari apa yang ingin dicapai pembaca, apa yang sudah ia pegang, dan di mana
 
 ## Contoh
 
-Bahan menyebut bahwa pengguna sudah di halaman Riwayat. Di menu Unduh, pilih bulan lalu tekan Buat PDF. Status berubah menjadi Siap. Selama statusnya Diproses, pengguna perlu menunggu. Saat siap, tekan Simpan.
+Bahan menyebut bahwa pengguna sudah di halaman Riwayat. Di menu Unduh, pengguna memilih bulan laporan, lalu menekan Buat PDF. Pengguna perlu menunggu sampai status berubah dari Diproses menjadi Siap sebelum menekan Simpan.
 
 > **Mengunduh laporan bulanan**
 >
@@ -40,4 +40,4 @@ Bahan menyebut bahwa pengguna sudah di halaman Riwayat. Di menu Unduh, pilih bul
 
 Kalau pembaca hanya bertanya kenapa belum bisa menyimpan saat statusnya **Diproses**, jawab langsung “Tunggu sampai statusnya berubah menjadi **Siap**, lalu pilih **Simpan**.”
 
-Telusuri hasil seolah baru pertama kali mencoba. Pastikan pembaca sudah berada di tempat yang benar untuk tiap langkah dan tahu kapan selesai. Jika hasil akhir belum disebut di bahan, jangan menebak lokasi berkas atau pesan konfirmasi.
+Baca ulang petunjuknya sambil membayangkan diri sebagai pengguna baru. Pastikan pembaca sudah berada di tempat yang benar untuk tiap langkah dan tahu kapan selesai. Jika hasil akhir belum disebut di bahan, jangan menebak lokasi berkas atau pesan konfirmasi.
