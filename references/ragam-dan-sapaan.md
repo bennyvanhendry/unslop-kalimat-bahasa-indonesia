@@ -10,45 +10,47 @@ Fakta yang sama terdengar berbeda menurut hubungan penulis dengan pembacanya. Pu
 
 ## Memilih sapaan
 
-Bahasa Indonesia tidak punya kata "you" yang netral. Setiap pilihan memberi tahu jarak.
+Periksa cara penulis biasanya menyapa penerima yang sama. Pertimbangkan hubungan mereka dan kebiasaan di tempat percakapan berlangsung.
 
 | Sapaan | Kesannya | Cocok untuk |
 | --- | --- | --- |
-| tanpa sapaan | paling aman, tidak menebak apa pun | teks aplikasi, pengumuman, artikel |
-| Bapak, Ibu | hormat | pelanggan yang lebih tua, email kerja, warga |
-| Kak | sopan dan ringan, tidak menebak umur atau jenis kelamin | penjual dan pembeli di chat |
-| Anda | berjarak, resmi, untuk orang yang tidak dikenal | formulir, layanan lembaga, iklan |
-| kamu | akrab | pembaca muda, merek yang memang santai |
+| tanpa sapaan | langsung ke isi | teks aplikasi, pengumuman, artikel |
+| Bapak, Ibu | hormat | surat, email kerja, layanan yang biasa memakai sapaan ini |
+| Kak | akrab dan sopan di sebagian percakapan | obrolan penjual dan pembeli bila sudah biasa dipakai |
+| Anda | netral atau resmi, tergantung gaya layanan | formulir, layanan lembaga, iklan |
+| kamu | akrab | pembaca yang biasa disapa begitu |
 | kalian | akrab, untuk banyak orang | komunitas, video |
 | nama orangnya | hangat | chat, email |
-| lo, gue | akrab ala anak muda Jakarta | hanya kalau akunnya memang begitu |
+| lo, gue | akrab dalam lingkungan tertentu | dialog atau akun yang sudah memakai pasangan ini |
 
-Dalam penelitian, pemakai *gue* dan *lo* dinilai angkuh oleh penutur muda di Bandung dan Malang. Untuk pembaca dari berbagai daerah, "kamu" lebih aman. *Mas*, *Mbak*, *Teh*, dan sapaan daerah lain dipakai kalau pengguna memakainya.
+Sapaan yang terasa akrab bagi satu kelompok bisa terasa kurang sopan bagi kelompok lain. Ikuti kebiasaan penutur saat memakai *Mas*, *Mbak*, *Teh*, atau sapaan daerah lain.
 
-**Kami dan kita.** "Kami" tidak mengajak pembaca, "kita" mengajaknya. "Kami buka setiap hari", "besok kita kerja bakti".
+**Kami dan kita.** “Kami” tidak mencakup lawan bicara. “Kita” mencakupnya. Panitia bisa menulis “Kami menyiapkan alatnya” dan mengajak warga dengan “Besok kita bersihkan selokan bersama.”
 
-**Penulisan.** "Anda" selalu berhuruf kapital. Bapak, Ibu, dan Kak berhuruf kapital saat dipakai menyapa, dan didahului koma: "Terima kasih, Bu."
+**Penulisan.** Tulis “Anda” dengan huruf kapital. Gunakan huruf kapital untuk Bapak, Ibu, dan Kak saat menyapa. Pisahkan sapaan dengan [koma](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/) sesuai letaknya. “Bu, silakan masuk.” “Terima kasih, Bu.” Dalam “Apakah Ibu sudah menerima pesanan?”, *Ibu* berfungsi sebagai subjek sehingga tidak dipisahkan dengan koma.
 
 **Kalau ragu**, periksa sapaan yang dipakai dalam contoh untuk penerima yang sama. Sapaan pengguna saat meminta bantuan belum tentu cocok untuk pelanggannya. Bila tidak ada petunjuk, tulis tanpa sapaan.
 
 ## Tiga tingkat ragam
 
+Tabel ini memberi contoh pilihan. Surat pribadi bisa akrab, sedangkan video pengumuman resmi bisa memakai bahasa baku.
+
 | | Resmi | Umum yang rapi | Santai |
 | --- | --- | --- | --- |
 | Tempatnya | surat dinas, laporan, ketentuan | artikel, email, pengumuman, aplikasi | chat akrab, caption, video |
-| Susunan | lengkap, subjek disebut | subjek yang jelas dilepas | sering tanpa subjek |
+| Susunan | pelaku dan tanggung jawab jelas | subjek yang sama bisa disebut sekali | subjek boleh tersirat jika sudah jelas |
 | Penghubung | tetapi, oleh karena itu, sehingga | tetapi, tapi, karena itu, jadi | tapi, jadi, makanya, terus |
-| Penyangkal | tidak | tidak | tidak, nggak |
-| Imbuhan | lengkap | lengkap | boleh luruh: nyiapin, bantuin |
-| Partikel | tidak ada | jarang | satu, kalau ada tugasnya |
+| Penyangkal | tidak, bukan | tidak, bukan | tidak, nggak, bukan |
+| Kata kerja | menyiapkan, membantu | menyiapkan, membantu | bisa juga nyiapin, bantuin |
+| Partikel percakapan | biasanya dihindari | misalnya *ya* saat mengingatkan | sesuaikan dengan maksud penutur |
 
 Di antara resmi dan santai ada rentang yang lebar. "Saya" bersama "udah" biasa terdengar di obrolan kantor. Yang janggal adalah lompatan jauh dalam satu tulisan: "Dengan ini kami sampaikan bahwa promonya udah mulai, guys."
 
-**Kata tidak.** Dalam tulisan umum pakai *tidak*. Untuk tulisan santai pilih satu dari *nggak*, *enggak*, atau *gak*, lalu seragamkan.
+**Kata tidak.** “Tidak” juga wajar dalam percakapan santai. Kalau penutur biasa memakai *nggak*, *enggak*, atau *gak*, ikuti kebiasaannya. Tokoh lain bisa punya pilihan berbeda.
 
-**Santai yang tetap rapi.** *Di* dan *ke* tetap dipisah, kalimat tetap diawali huruf kapital, dan singkatan seperti *yg*, *dgn*, *utk* tidak dipakai kecuali meniru chat pengguna.
+**Santai yang tetap rapi.** Pisahkan kata depan *di* dan *ke* seperti dalam “di rumah” dan “ke kantor”. Awalan tetap melekat seperti dalam “dikirim” dan “kedua”. Gunakan huruf kapital di awal kalimat dan tulis kata secara utuh, kecuali bila perlu mengikuti gaya chat penulis.
 
-**Pembaca campuran umur dan daerah.** Pakai kata sehari-hari yang dikenal semua orang, dan lepaskan slang. Slang menua, dan yang akrab di satu kota bisa asing di kota lain.
+**Pembaca dari berbagai usia dan daerah.** Pilih ungkapan yang mudah dipahami lintas daerah. Bila istilah setempat penting, jelaskan artinya saat pertama muncul.
 
 ## Partikel
 
@@ -66,8 +68,8 @@ Partikel menunjukkan sikap penutur. Pilih sesuai fungsi dan gaya tokoh atau penu
 | nah | masuk ke langkah atau hal utama | Nah, sekarang masukkan berasnya. |
 | yuk | mengajak bersama | Lari bareng, yuk. |
 
-Kalau partikelnya dibuang dan maknanya tidak berubah sama sekali, partikel itu tempelan.
+Coba baca dengan dan tanpa partikel. “Bisa dicicil” memberi informasi. “Bisa dicicil kok” juga bisa menenangkan orang yang khawatir harus membayar sekaligus.
 
 ## Tetap tenang
 
-Kabar duka, tagihan, keamanan akun, penghapusan data, sanksi, dan gangguan layanan tidak memakai slang, partikel, atau candaan. Gaya merek yang santai pun turun ke ragam umum yang rapi di sini.
+Untuk kabar duka, tagihan, keamanan akun, penghapusan data, sanksi, dan gangguan layanan, pilih nada yang tenang. Hindari candaan dan ungkapan yang meremehkan masalah. Pertahankan sapaan atau ungkapan simpati yang sesuai.
