@@ -100,6 +100,14 @@ class PolaKalimat(unittest.TestCase):
 
     def test_awalan_dan_pengulangan(self):
         for kategori, tandai, lewatkan in (
+            ("ejaan", "Masih harus mengantri.", "Mari mengantre di loket."),
+            ("ejaan", "Antrian di kasir.", "Antrean di kasir."),
+            ("ejaan", "Suratnya sudah ku baca.", "Suratnya sudah kubaca. Kau masih muda."),
+            ("boros", "Ulangi kembali prosesnya.", "Kembali ke langkah pertama."),
+            ("kalke", "Saya akan memberi Anda sebuah panggilan.", "Ia menerima panggilan telepon."),
+            ("kalke", "Semoga surat ini menemukan Anda sehat.", "Semoga kabar Anda baik."),
+            ("kalke", "Tim bekerja pada pengembangan situs.", "Dia bekerja pada malam hari."),
+            ("kosong", "Raih peluang tanpa batas.", "Paket internet tanpa batas waktu."),
             ("ejaan", "Acara di tunda.", "Acara ditunda. Kami menunggu di luar."),
             ("boros", "Silakan turun ke bawah.", "Ia turun ke bawah jembatan."),
             ("boros", "Jumlahnya sekitar kurang lebih 40.", "Jumlahnya kurang lebih 40."),

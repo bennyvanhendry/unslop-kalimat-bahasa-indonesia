@@ -1,8 +1,12 @@
 # jenis	batas	pola	saran
 # batas = jumlah kemunculan paling sedikit dalam satu naskah sebelum ditandai
+ejaan	1	\bku (?=(?:kirim|bawa|simpan|ambil|terima|lihat|beli|baca|tulis|jual|buat|pilih|bayar|buka|temui|ingat|minta|dengar|pinjam|tunggu|cari|beri)(?:kan|nya|mu)?\b)	Satukan kata ganti ku- dengan kata sesudahnya, misalnya “kubaca”. Jika memakai “aku”, tulis “aku baca”.
 ejaan	1	\bdi (?:undur|tunda|kirim|unggah|unduh|simpan|batalkan|setujui|tolak|terima|periksa|perbarui|gunakan|hapus|jadwalkan|lakukan|bayar|buka|tutup|umumkan|ubah|isi|pilih|hubungi|berikan|tulis|baca)(?:kan|nya)?\b	Tulis awalan di- serangkai dengan kata kerja, misalnya “diundur”. Pisahkan jika “di” menunjukkan tempat.
 kalke	1	\b(?:tidak|tak|kurang|belum|nggak|gak) membuat akal\b(?! (?:sehat|saya|kita|mereka|anda)\b)	Jika maksudnya tidak logis, gunakan “tidak masuk akal”.
 kalke	1	\b(?:mengambil|ambil) (?:sebuah )?pandangan (?:pada|ke|atas)\b	Jika maksudnya melihat atau memeriksa sesuatu, sebut tindakannya langsung.
+kalke	1	\b(?:memberi|memberikan|beri|kasih)(?:mu|ku|nya| (?:anda|kamu|saya|aku|kami|mereka)) (?:sebuah )?panggilan\b	Jika maksudnya menghubungi lewat telepon, coba “menelepon”. Periksa dulu apakah yang dimaksud nama panggilan atau surat resmi.
+kalke	1	\b(?:semoga|berharap) (?:pesan|surel|email|surat) ini (?:menemukan|menjumpai)(?:mu|nya| anda| kamu)\b	Jika sekadar menyapa, coba “Semoga kabar Anda baik” atau langsung sampaikan keperluannya.
+kalke	1	\b(?:bekerja|bekerjalah) pada (?:perbaikan|peningkatan|penyelesaian|pengembangan|pembuatan|pembaruan)\b	Coba sebut tindakan tim secara langsung. Pertahankan kata seperti “sedang” jika pekerjaannya belum selesai.
 kalke	1	(?:,\s+|\b(?:kondisi|situasi|era|zaman|masa|momen|titik|saat|tempat|dunia|keadaan|hari) )di ?mana\b(?!\s*pun\b|[^.!?\n]*\?)	Jika menghubungkan dua bagian kalimat, coba “yang”, “tempat”, atau “ketika”. Pertahankan jika menanyakan lokasi.
 kalke	1	,\s+yang mana\b(?![^.!?\n]*\?)	Jika ini penghubung, coba “yang” atau mulai kalimat baru. Pertahankan jika membahas pilihan.
 kalke	1	\b(?:itulah|inilah) (?:alasan )?(?:mengapa|kenapa)\b(?![^.!?\n]*\?)	Pakai "makanya", "karena itu", atau "itu sebabnya".
@@ -39,6 +43,7 @@ kosong	1	\bbukan(?:lah)?(?: karena| soal| tentang)?\b(?! hanya| sekadar| cuma| s
 kosong	1	\b(?:di|dalam|pada) (?:artikel|tulisan|video|panduan|pembahasan|konten) (?:ini|kali ini)\b|\bkita (?:akan )?(?:bahas|kupas|ulas) (?:satu per satu|tuntas|bersama)\b|\bsimak (?:selengkapnya|ulasan|penjelasan|artikel|pembahasan)	Kalimat pengumuman. Langsung ke isinya.
 kosong	1	\b(?:tahukah|pernahkah|sudahkah) (?:kamu|anda|kalian)\b	Jika hanya pengantar, coba langsung ke isi. Pertahankan bila penutur memang mengharapkan jawaban.
 kosong	1	\b(?:aman dan nyaman|nyaman dan aman|efektif dan efisien|cepat dan tepat|mudah dan cepat|cepat dan mudah|praktis dan efisien|tepat dan cepat)\b	Pilih satu yang bisa dibuktikan.
+kosong	1	\b(?:kemungkinan|kesuksesan|peluang|potensi|inovasi|kreativitas) tanpa batas\b|\bperpaduan sempurna (?:antara|dari)\b	Dalam promosi, sebutkan manfaat yang didukung bahan. Jika penawaran benar-benar tanpa batas, sebutkan apa yang tidak dibatasi.
 kosong	1	\bsolusi (?:terbaik|tepat|cerdas|inovatif|menyeluruh|lengkap)\b|\bpengalaman (?:yang )?(?:tak terlupakan|luar biasa|berbeda|istimewa)\b|\bberkomitmen untuk\b	Sebut apa yang benar-benar didapat pembaca.
 kosong	1	\blanskap (?:digital|bisnis|industri|teknologi|politik|pendidikan|ekonomi)\b|\bmenavigasi\b|\bmemberdayakan\b|\bsinergi\w*\b|\bholistik\b|\btransformatif\b|\brevolusioner\b	Ganti dengan kata yang menunjuk hal nyata.
 kosong	1	\bsemoga (?:bermanfaat|membantu|informasi|artikel|penjelasan)\b|\btunggu apa lagi\b|\bselamat mencoba\b	Jika hanya penutup umum, akhiri tulisan pada informasi terakhir. Dalam pesan pribadi, pertahankan ucapan yang sesuai.
@@ -51,6 +56,7 @@ ulang	3	\btersebut\b	Ganti sebagian dengan "itu" atau "-nya".
 ulang	3	\bmerupakan\b	Pakai kata kerja yang menjelaskan, atau hilangkan.
 boros	1	\b(?:naik ke atas|turun ke bawah)\b(?=\s*(?:[.,!?]|$))	Cukup “naik” atau “turun” jika arahnya sudah jelas. Pertahankan bila penutur perlu menegaskan tujuan.
 boros	1	\b(?:sekitar kurang lebih|kurang lebih sekitar|kira-kira sekitar|sekitar kira-kira|masing-masing sendiri)\b	Pilih salah satu jika kedua ungkapan menyatakan hal yang sama.
+boros	1	\b(?:ulangi kembali|mengulangi kembali|diulangi kembali|tambahan ekstra|ekstra tambahan|kembali lagi ke semula)\b	Coba hilangkan pengulangan jika tidak ada penekanan khusus.
 boros	1	\bsaling [a-z-]+ satu sama lain\b	Coba hilangkan “satu sama lain” jika “saling” sudah menyatakan hubungan timbal balik.
 boros	1	\bhanya (?:berlaku|tersedia|dibuka|diberikan|ditujukan) (?:untuk|bagi) (?:[\w-]+ ){1,6}saja\b(?=\s*(?:[.,!?]|$))	Jika “hanya” sudah membatasi penerima, coba hilangkan “saja”. Pastikan syaratnya tetap jelas.
 boros	1	\badalah (?:merupakan|sebuah|suatu)\b|\bmerupakan (?:sebuah|suatu|adalah)\b	Cukup "adalah", "merupakan", atau tanpa keduanya.
