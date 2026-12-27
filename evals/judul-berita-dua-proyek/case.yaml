@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: judul-berita-dua-proyek
+expected_outcome: |
+  Pertanyaan singkat untuk menentukan proyek yang dituju sebelum menyunting judul, tanpa mengubah status dugaan menjadi kepastian.

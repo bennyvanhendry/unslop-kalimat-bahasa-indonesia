@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sunting-langkah-tutorial
+expected_outcome: |
+  Satu langkah bernomor 2 yang menyebut tombol “Ajukan jadwal” dan status “Menunggu persetujuan” di Ruang Warga.
