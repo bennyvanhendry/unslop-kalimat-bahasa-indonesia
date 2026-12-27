@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dubbing-dua-penutur
+expected_outcome: |
+  Dua baris dialog alami yang menjaga kode waktu, giliran bicara, dan keraguan penutur.
