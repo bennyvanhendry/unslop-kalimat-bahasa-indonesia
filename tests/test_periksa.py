@@ -39,7 +39,7 @@ class Data(unittest.TestCase):
     def test_kelaziman(self):
         kamus = muat_frekuensi()
         self.assertEqual(label(kamus.get("efektif")), "lazim")
-        self.assertEqual(label(kamus.get("mangkus")), "nyaris tidak dipakai")
+        self.assertEqual(label(kamus.get("mangkus")), "belum ada data")
         self.assertEqual(bentuk_dasar("tautannya", {"tautan": 1}), "tautan")
 
 
@@ -163,6 +163,23 @@ class Judul(unittest.TestCase):
 
 
 class Makna(unittest.TestCase):
+    def test_status_berita_dan_keputusan(self):
+        for awal, hasil in (("Jembatan diduga retak.", "Jembatan retak."),
+                            ("Menurut warga, pasar tutup.", "Pasar tutup."),
+                            ("Dana diusulkan.", "Dana disetujui."),
+                            ("Pesanan akan dikirim.", "Pesanan sudah dikirim.")):
+            self.assertIn("status-atau-sumber", kelompok(awal, hasil))
+        self.assertFalse(kelompok("DIDUGA retak.", "Diduga retak."))
+
+    def test_syarat_penawaran_dan_tujuan(self):
+        for awal, hasil in (("Harga mulai dari Rp50.000", "Harga Rp50.000"),
+                            ("Khusus anggota", "Anggota"), ("Gratis ongkir", "Ongkir"),
+                            ("Belanja di atas Rp50.000", "Belanja Rp50.000"),
+                            ("Selama persediaan ada", "Persediaan ada")):
+            self.assertIn("batas-atau-kepastian", kelompok(awal, hasil))
+        self.assertIn("sebab-atau-tujuan", kelompok("Hujan. Acara ditunda.", "Acara ditunda karena hujan."))
+        self.assertIn("sebab-atau-tujuan", kelompok("Agar hemat.", "Sehingga hemat."))
+
     def test_batas(self):
         for a, b in (("maksimal 4", "minimal 4"), ("tidak semua", "semua tidak"), ("belum tentu", "pasti"),
                      ("boleh", "harus"), ("paling lambat Jumat", "sebelum Jumat")):

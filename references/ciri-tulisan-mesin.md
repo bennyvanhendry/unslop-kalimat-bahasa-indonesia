@@ -37,7 +37,7 @@ Model yang lebih baru jarang memakai klise lama. Dari 36 tulisan AI tahun 2026 y
 | Merangkul pembaca | "Kamu tidak sendirian." | Tiruan Inggris, akrabnya dibuat-buat | Lanjut ke isi | |
 | Pasangan pendek berulang | "Rencananya hemat. Nyatanya boros." | Iramanya langsung terbaca sebagai rumus | Gabungkan sebagian | Sekali, di tempat yang tepat |
 | Pertanyaan yang dijawab sendiri | "Hasilnya? Mengejutkan." | Menahan isi | Tulis hasilnya | Naskah lisan, sesekali |
-| Generalisasi | "Hampir semua orang pernah mengalaminya." | Tampak seperti data | "Sering terjadi", atau hapus | Ada sumbernya |
+| Generalisasi | "Hampir semua orang pernah mengalaminya." | Tampak seperti data | Sebut kejadian yang diketahui atau hapus klaimnya | Ada sumbernya |
 | Sebab yang diselipkan | "Karena itu, panitia menunda ..." | Bahannya tidak menyebut hubungan itu | Tulis dua fakta tanpa sambungan | Hubungannya disebut di bahan |
 | Laporan kepatuhan | "Saya sengaja tidak menyebut angka karena ..." | Pengguna tidak menanyakannya | Hapus | Ada keputusan yang harus diambil pengguna |
 | Keterangan tugas ikut tercetak | "Pembacanya orang tua murid" di dalam surat edaran | Itu catatan untuk penulis | Tulis yang berguna bagi pembaca | |
@@ -75,4 +75,4 @@ Menukar kata saja tidak menolong. "Hal ini" yang diganti "ini" di setiap kalimat
 >
 > **Suntingan.** Bersepeda menyehatkan jantung dan bisa menyegarkan pikiran. Pada Mei, Dinas Perhubungan Kota Kenanga mencatat 320 pesepeda per hari di Jalan Merdeka, turun 12% dari April.
 
-Klaim tentang gaya hidup sehat dilepas karena hanya mengulang dua manfaat sesudahnya. Sebutkan penghapusan seperti ini kepada pengguna dalam satu kalimat, supaya ia bisa memutuskan.
+Klaim tentang gaya hidup sehat dilepas karena hanya mengulang dua manfaat sesudahnya. Jika diminta menjelaskan perubahan, tunjukkan bagian yang mengulang isi dan mengapa bagian itu dihapus.

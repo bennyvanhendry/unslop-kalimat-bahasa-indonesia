@@ -9,13 +9,13 @@ Berkas ini untuk naskah yang sudah ada: disunting, di-unslop, disederhanakan, at
 | "Perbaiki ejaannya" | ejaan dan tanda baca saja; kata dan urutannya tetap |
 | "Rapikan", "biar enak dibaca" | susunan kalimat, pilihan kata |
 | "Unslop", "jangan kayak AI" | susunan dan pilihan kata, ditambah pembuangan kalimat kosong |
-| "Ringkas", "pendekkan" | panjangnya; fakta yang dibuang disebutkan |
+| "Ringkas", "pendekkan" | panjang dan rincian sekunder, dengan tetap menjaga syarat yang menentukan makna |
 | "Tulis ulang" | susunan gagasan, dengan fakta yang sama |
 | "Periksa", "audit" | tidak ada; laporkan temuannya |
 
 Kalimat yang sudah baik dibiarkan. Mengembalikan naskah tanpa perubahan adalah hasil yang sah.
 
-**Harapan umum dan basa-basi bukan fakta.** "Diharapkan semua pihak merasa nyaman" boleh dibuang walaupun pengguna berpesan "faktanya jangan berubah". Yang dijaga adalah pelaku, angka, waktu, syarat, larangan, dan kepastian. Sebutkan pembuangannya dalam satu kalimat.
+**Periksa fungsi kalimatnya.** “Peserta diharapkan hadir sebelum pukul delapan” menyampaikan permintaan. “Peserta diharapkan merasa nyaman” bisa menyatakan tujuan panitia. Hapus hanya jika bagian itu tidak membantu penerima dan batas suntingan mengizinkannya.
 
 **Suara penulis dipertahankan.** Sapaan, tingkat santai, dan kebiasaan yang disengaja tetap. Kalau pengguna memberi contoh tulisannya, contoh itu menang atas anjuran gaya di skill ini.
 
@@ -24,7 +24,7 @@ Kalimat yang sudah baik dibiarkan. Mengembalikan naskah tanpa perubahan adalah h
 ## Urutan kerja
 
 1. Baca sampai habis. Catat fakta, syarat, dan pengecualiannya.
-2. Hapus kalimat yang tidak memberi tahu apa-apa.
+2. Tandai bagian yang membingungkan atau berulang. Dalam audit, jelaskan dampaknya. Dalam revisi, ubah hanya bagian yang diizinkan.
 3. Ucapkan maksud tiap kalimat yang tersisa, lalu tulis ulang yang kaku.
 4. Cocokkan dengan naskah asal dari dua arah: apakah ada yang hilang, dan apakah pembaca sekarang bisa menyimpulkan hal yang tadinya tidak dinyatakan.
 
@@ -41,9 +41,9 @@ Kalau satu kalimat punya dua tafsir yang mengubah tanggung jawab atau hasil, tun
 
 ## Menyerahkan hasil
 
-Berikan naskah jadinya. Tambahkan paling banyak dua kalimat kalau ada fakta yang dibuang, bagian yang mendua, atau data yang kurang. Daftar perubahan diberikan kalau diminta.
+Berikan naskah jadinya sesuai format yang diminta. Jika ada informasi yang perlu dikonfirmasi, pisahkan catatan itu dari teks siap pakai. Berikan daftar perubahan hanya jika diminta.
 
-Untuk audit, tulis tiap temuan dengan tiga hal: kalimatnya, akibatnya bagi pembaca, dan usulan gantinya. Beri nomor supaya pengguna bisa menyetujui satu per satu. Dahulukan yang mengubah pemahaman, baru soal selera.
+Untuk audit, tunjukkan bagian yang diperiksa, bukti dari konteks proyek, dan dampaknya bagi pembaca. Jika usulan pengganti diizinkan, berikan contoh seperlunya. Dahulukan masalah makna sebelum pilihan gaya.
 
 ## Banyak berkas dan teks terstruktur
 
@@ -76,6 +76,6 @@ python3 scripts/periksa.py judul.txt --judul
 | tanda | tanda baca |
 | judul, klaim | hanya dengan `--judul` |
 
-Dengan `--asal`, alat ini menampilkan angka, kutipan, tautan, variabel, dan kata batas yang hilang atau muncul. `--ragam resmi` tidak menandai kata resmi. `--kata-jarang` menampilkan kata yang jarang dipakai orang. `--tanpa-cuplikan` tidak mencetak potongan naskah.
+Dengan `--asal`, alat ini membandingkan angka, kutipan, tautan, variabel, dan kata yang menandai batas, status, sumber, sebab, atau tujuan. Cek misalnya apakah “diusulkan” berubah menjadi “disetujui” atau “karena” muncul tanpa dukungan bahan. `--ragam resmi` tidak menandai kata resmi. `--kata-jarang` menampilkan kata yang sangat jarang muncul atau belum tercatat dalam data. `--tanpa-cuplikan` tidak mencetak potongan naskah.
 
 Tanda bukan vonis. Alat ini tidak tahu siapa mengirim laporan kepada siapa, dan tidak bisa menilai apakah sebuah kalimat enak dibaca. Kode keluar 0 berarti tidak ada tanda, 1 ada yang perlu dilihat, 2 berkasnya bermasalah.

@@ -29,7 +29,7 @@ Dalam penelitian, pemakai *gue* dan *lo* dinilai angkuh oleh penutur muda di Ban
 
 **Penulisan.** "Anda" selalu berhuruf kapital. Bapak, Ibu, dan Kak berhuruf kapital saat dipakai menyapa, dan didahului koma: "Terima kasih, Bu."
 
-**Kalau ragu**, tiru sapaan yang sudah dipakai pengguna atau pembacanya.
+**Kalau ragu**, periksa sapaan yang dipakai dalam contoh untuk penerima yang sama. Sapaan pengguna saat meminta bantuan belum tentu cocok untuk pelanggannya. Bila tidak ada petunjuk, tulis tanpa sapaan.
 
 ## Tiga tingkat ragam
 
@@ -52,7 +52,7 @@ Di antara resmi dan santai ada rentang yang lebar. "Saya" bersama "udah" biasa t
 
 ## Partikel
 
-Partikel membawa sikap penulis. Pakai satu dalam satu kalimat, dan hanya di tulisan santai.
+Partikel menunjukkan sikap penutur. Pilih sesuai fungsi dan gaya tokoh atau penulis. Jangan menyisipkan partikel hanya agar terdengar santai.
 
 | Partikel | Tugasnya | Contoh |
 | --- | --- | --- |

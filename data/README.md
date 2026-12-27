@@ -3,7 +3,7 @@
 | Berkas | Isi | Lisensi |
 | --- | --- | --- |
 | `frekuensi-kata.tsv` | kemunculan per sejuta kata di percakapan, berita, dan web | CC BY-SA 4.0 |
-| `pilihan-kata.tsv` | kata yang sebaiknya diganti beserta gantinya | MIT |
+| `pilihan-kata.tsv` | pilihan kata dan catatan kapan saran itu sesuai | MIT |
 | `pola.tsv` | pola kalimat yang ditandai alat periksa | MIT |
 
 `frekuensi-kata.tsv` berisi hitungan, tanpa teks aslinya. Sumbernya:

@@ -33,9 +33,19 @@ BATAS = re.compile(
     r"\b(?:tidak semua|tidak boleh|belum tentu|paling (?:sedikit|banyak|lambat|cepat)|"
     r"lebih dari|kurang dari|hanya jika|tidak|tak|bukan|belum|tanpa|kecuali|jangan|wajib|"
     r"harus|boleh|dilarang|dapat|bisa|mungkin|pasti|hanya|semua|setiap|sebagian|jika|"
-    r"sebelum|sesudah|setelah|hingga|sampai|minimal|maksimal|setidaknya|sedikitnya)\b",
+    r"sebelum|sesudah|setelah|hingga|sampai|minimal|maksimal|setidaknya|sedikitnya|"
+    r"mulai dari|khusus|selama|paling lama|di atas|di bawah|gratis|berbayar|asalkan|"
+    r"mohon|diminta|diharapkan|berhak|sebaiknya)\b",
     re.IGNORECASE,
 )
+STATUS = re.compile(
+    r"\b(?:diduga|dugaan|diperkirakan|menurut|dikabarkan|dikonfirmasi|dipastikan|"
+    r"rencana(?:nya)?|direncanakan|diusulkan|mengusulkan|usulan|ditargetkan|"
+    r"diajukan|disetujui|ditolak|ditunda|dibatalkan|dijadwalkan|menunggu|"
+    r"akan|sedang|masih|sudah|telah)\b",
+    re.IGNORECASE,
+)
+HUBUNGAN = re.compile(r"\b(?:karena|sebab|akibat|akibatnya|sehingga|menyebabkan|agar|supaya|berkat)\b", re.I)
 
 KATA = re.compile(r"[A-Za-z]+(?:-[A-Za-z]+)*")
 AKHIR_KALIMAT = re.compile(r"(?<=[.!?])[\"”']?\s+(?=[A-Z\"“])")
@@ -224,9 +234,10 @@ def unsur(teks):
     """Hal yang tidak boleh berubah tanpa sengaja saat menyunting."""
     hasil = {"kode-sebaris": [m[0] for m in KODE.finditer(PAGAR.sub("", teks))]}
     for nama, pola in (("variabel", VARIABEL), ("tautan", TAUTAN), ("kutipan", KUTIPAN),
-                       ("angka-atau-satuan", ANGKA), ("batas-atau-kepastian", BATAS)):
+                       ("angka-atau-satuan", ANGKA), ("batas-atau-kepastian", BATAS),
+                       ("status-atau-sumber", STATUS), ("sebab-atau-tujuan", HUBUNGAN)):
         nilai = [m[0] for m in pola.finditer(teks)]
-        hasil[nama] = [n.casefold() for n in nilai] if nama == "batas-atau-kepastian" else nilai
+        hasil[nama] = [n.casefold() for n in nilai] if pola.flags & re.I else nilai
     return hasil
 
 
@@ -244,7 +255,7 @@ def kata_jarang(teks):
     hasil = set()
     for kata in KATA.findall(prosa(teks)):
         if kata.islower() and len(kata) > 3:
-            if label(kamus.get(bentuk_dasar(kata, kamus))) in ("sangat jarang", "nyaris tidak dipakai"):
+            if label(kamus.get(bentuk_dasar(kata, kamus))) in ("sangat jarang", "belum ada data"):
                 hasil.add(kata)
     return sorted(hasil)
 
@@ -259,7 +270,7 @@ def main():
     parser.add_argument("--asal", help="Naskah asal, untuk mencocokkan fakta sebelum dan sesudah disunting")
     parser.add_argument("--ragam", choices=("santai", "umum", "resmi"), default="umum")
     parser.add_argument("--judul", action="store_true", help="Baca setiap baris sebagai judul atau hook")
-    parser.add_argument("--kata-jarang", action="store_true", help="Tampilkan juga kata yang jarang dipakai orang")
+    parser.add_argument("--kata-jarang", action="store_true", help="Tampilkan juga kata yang jarang muncul atau tidak tercatat dalam data")
     parser.add_argument("--tanpa-cuplikan", action="store_true", help="Jangan cetak potongan naskah")
     args = parser.parse_args()
     try:
@@ -275,7 +286,7 @@ def main():
     if args.kata_jarang and not args.tanpa_cuplikan:
         jarang = kata_jarang(teks)
         if jarang:
-            print("Kata yang jarang dipakai orang: " + ", ".join(jarang))
+            print("Kata yang jarang muncul atau tidak tercatat dalam data: " + ", ".join(jarang))
     perubahan = list(beda(asal, teks)) if asal is not None else []
     for nama, hilang, muncul in perubahan:
         rincian = ""

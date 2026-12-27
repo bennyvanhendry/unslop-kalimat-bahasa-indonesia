@@ -35,13 +35,13 @@ Pada janji, sanksi, dan kewajiban, pelakunya tetap disebut. "Uang akan dikembali
 - Artikel dan email melepas subjek yang sama di anak kalimat berikutnya: "Kami menerima paket itu, langsung membukanya, lalu memeriksa isinya."
 - Surat resmi dan teks hukum menyebutnya.
 
-**Jumlah dan waktu cukup ditandai sekali.** "Lima buku", "semua murid", "kemarin saya ke pasar". Bentuk ulang dipakai kalau jumlahnya tidak terlihat dan memang penting. *Sudah* membawa rasa "akhirnya terjadi", sedangkan *telah* netral dan bernada laporan.
+**Jumlah dan waktu cukup ditandai sekali.** "Lima buku", "semua murid", "kemarin saya ke pasar". Bentuk ulang dipakai kalau jumlahnya tidak terlihat dan memang penting. Pertahankan “sudah” bila statusnya penting. “Sudah dikirim” menegaskan pengiriman selesai. “Telah” lazim dalam laporan.
 
-**-nya, itu, dan ada.** "-nya" menunjuk hal yang sudah dikenal: "Hujannya sudah reda." Hindari kalau ada dua hal yang bisa dirujuk, dan jangan menempelkannya pada setiap benda. "Itu" merangkum kejadian sebelumnya: "Mereka berangkat lebih pagi. Itu dilakukan supaya tidak kena macet." "Ada" memperkenalkan hal baru: "Ada pasar malam di lapangan."
+**-nya, itu, dan ada.** "-nya" menunjuk hal yang sudah dikenal: "Hujannya sudah reda." Hindari kalau ada dua hal yang bisa dirujuk, dan jangan menempelkannya pada setiap benda. “Itu” bisa menunjuk hal yang baru dibicarakan. “Jadwalnya ada di halaman depan. Di halaman itu juga ada peta lokasi.” "Ada" memperkenalkan hal baru: "Ada pasar malam di lapangan."
 
 **Buka topik dengan "soal" atau "kalau".** "Kalau buku referensi, hanya bisa dibaca di tempat." Dalam tulisan resmi, topiknya langsung dijadikan subjek.
 
-**Kata kerja langsung.** Mengecek, membayar, naik, bertujuan. Bentuk "melakukan perjalanan" dan "mengadakan penelitian" tetap wajar karena tidak punya kata kerja tunggal yang sepadan.
+**Kata kerja langsung.** Mengecek, membayar, naik, bertujuan. “Melakukan perjalanan” dan “mengadakan penelitian” tetap wajar dalam laporan. “Bepergian” atau “meneliti” juga bisa dipakai bila sesuai dengan maksud penulis.
 
 **Kalimat pendek juga perlu.** Di tulisan manusia, 11% kalimat berisi tujuh kata atau kurang. Di tulisan ChatGPT hanya 2,3%. Separuh kalimat berita Indonesia panjangnya 15 kata atau kurang, dan 90% tidak lebih dari 27 kata. Angka ini gambaran, jangan dijadikan kuota.
 
@@ -55,7 +55,7 @@ Kolom terakhir penting: banyak bentuk ini sah di tempatnya.
 | ..., yang mana sangat membantu | which | ..., dan itu membantu | memilih: "yang mana?" |
 | itulah mengapa | that's why | makanya, karena itu | |
 | tidak pernah semudah ini | never been easier | sekarang lebih gampang | ada pembanding nyata |
-| ketika datang ke memilih sepatu | when it comes to | soal memilih sepatu | benar-benar datang |
+| ketika datang ke urusan biaya | when it comes to | soal biaya | benar-benar datang ke suatu tempat |
 | di akhir hari | at the end of the day | pada akhirnya, yang penting | penghujung hari |
 | mari kita selami | let's dive in | langsung ke isinya | |
 | kalau ini terdengar akrab | sounds familiar | pernah begini juga? | |
@@ -72,17 +72,17 @@ Kolom terakhir penting: banyak bentuk ini sah di tempatnya.
 | satu dari yang terbaik | one of the best | salah satu yang terbaik | perbandingan jumlah |
 | ini semua tentang keseimbangan | it's all about | yang dicari keseimbangan | |
 | banyak orang di luar sana | out there | banyak orang | |
-| berbasis di Malang | based in | dari Malang, berkantor di Malang | berbasis web, berbasis data |
+| berbasis di Malang | based in | berkantor di Malang bila lokasi kantor diketahui | pusat kegiatan memang di Malang |
 | membawa bisnis ke level berikutnya | next level | sebut apa yang membaik | |
 | kami dengar masukan Anda | we hear you | masukannya sudah kami terima | |
 | sebuah payung di sebuah toko | a, an | payung di toko | jumlah satu dipertentangkan |
 | dengan mudah dan dengan cepat | easily, quickly | gampang, cepat | dengan hati-hati, dengan sabar |
-| secara signifikan | significantly | tajam, jauh, banyak | istilah statistik |
+| secara signifikan | significantly | sebutkan besar perubahan jika diketahui | istilah statistik |
 | Temukan. Jelajahi. Nikmati. | Discover. Explore. Enjoy. | satu ajakan yang jelas | tombol tunggal |
 | dibuat oleh saya | made by me | saya buat | |
-| Melihat situasi memanas, petugas... | seeing that | Karena situasinya memanas, petugas... | |
+| Melihat situasi memanas, petugas... | seeing that | Saat situasi memanas, petugas... | petugas memang menyaksikan kejadiannya |
 
-Dua daftar itu tidak lengkap. Uji umumnya: ubah kembali kata demi kata ke bahasa Inggris. Kalau hasilnya terdengar seperti iklan atau blog, tulis ulang dari maksudnya.
+Kemiripan dengan bahasa Inggris saja belum cukup untuk menyarankan perubahan. Periksa dulu fungsi ungkapan itu dalam kalimat. “Berhenti untuk merokok” dan “berhenti merokok” punya arti berbeda.
 
 ## Pelaku dan rujukan
 

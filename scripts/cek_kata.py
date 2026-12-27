@@ -50,7 +50,7 @@ def nilai(angka):
 
 def label(angka):
     if angka is None:
-        return "nyaris tidak dipakai"
+        return "belum ada data"
     n = nilai(angka)
     if n >= 30:
         return "lazim"
