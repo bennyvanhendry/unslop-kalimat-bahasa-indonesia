@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop · Kalimat UI"
+  short_description: "Sesuaikan teks dengan keadaan layar dan tindakan pengguna"
+  default_prompt: "Gunakan $unslop-ui untuk merapikan teks layar ini tanpa mengubah kunci, variabel, atau fungsi tombol."

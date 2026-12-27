@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop · Artikel"
+  short_description: "Tulis artikel yang menjawab pertanyaan pembaca"
+  default_prompt: "Gunakan $unslop-artikel untuk menyusun artikel dari bahan ini sesuai pembaca dan tujuan yang saya sebutkan."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop · Berita"
+  short_description: "Bedakan peristiwa, pernyataan, dan dugaan"
+  default_prompt: "Gunakan $unslop-berita untuk menulis berita dari catatan ini dengan menyebut sumber setiap klaim yang perlu diatribusikan."
