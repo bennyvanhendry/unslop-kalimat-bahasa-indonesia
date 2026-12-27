@@ -13,17 +13,17 @@ pemengaruh	influencer	jarang
 galat	kesalahan, error	jarang	wajar di tulisan statistik
 saltik	salah ketik	jarang	
 narahubung	kontak	jarang	masih wajar di poster acara
-luring	offline, tatap muka, tanpa internet	jarang	
+luring	offline, tatap muka, tanpa internet	jarang	"tatap muka" hanya jika orangnya bertemu langsung
 surel	email	jarang	
 swafoto	selfie, foto sendiri	jarang	
-gawai	HP, perangkat, gadget	jarang	masih dipakai di berita
+gawai	perangkat, ponsel	jarang	pilih "ponsel" hanya jika perangkatnya memang telepon genggam
 pratayang	pratinjau, preview	jarang	
 senarai	daftar	jarang	
 nirkabel	tanpa kabel, wireless	jarang	wajar di spesifikasi produk
 kudapan	camilan	jarang	
 penganan	makanan, kue	jarang	
 pramuniaga	penjaga toko	jarang	
-linimasa	timeline, beranda	jarang	
+linimasa	urutan peristiwa	jarang	untuk media sosial, ikuti nama fitur yang tampil di aplikasi
 nawala	newsletter, buletin	jarang	
 tembolok	cache	jarang	
 pelantar	platform	jarang	
@@ -153,28 +153,28 @@ tanggungjawab	tanggung jawab	ejaan
 tandatangan	tanda tangan	ejaan	
 mengakselerasi	mempercepat	kaku	
 mengimplementasikan	menerapkan, menjalankan	kaku	
-memfasilitasi	membantu, menyediakan	kaku	
-mengoptimalkan	memaksimalkan, memakai sebaik mungkin	kaku	
+memfasilitasi	membantu peserta, menyediakan tempat	kaku	jika perannya memandu diskusi, tulis "memandu diskusi"
+mengoptimalkan	memakai waktu sebaik mungkin, menghemat biaya jika itu tujuannya	kaku	pertahankan "mengoptimalkan" jika ada beberapa sasaran yang harus dipenuhi sekaligus
 mengeksplorasi	menjelajahi, mencoba	kaku	
-mengidentifikasi	mengenali, mencari	kaku	
+mengidentifikasi	mengenali gejala, menentukan penyebab	kaku	jika penyebabnya masih dicari, jangan memberi kesan bahwa sudah ada hasilnya
 menginformasikan	memberi tahu	kaku	
 mempergunakan	memakai, menggunakan	kaku	
 dipergunakan	dipakai, digunakan	kaku	
 berdomisili	tinggal	kaku	
 senantiasa	selalu	kaku	
-signifikan	besar, jauh, tajam	kaku	wajar di tulisan statistik
+signifikan	sebutkan besarnya perubahan jika angkanya tersedia	kaku	pertahankan istilah statistik "signifikan" karena perbedaannya bisa kecil
 komprehensif	lengkap, menyeluruh	kaku	
 krusial	penting sekali, menentukan	kaku	
 esensial	pokok, wajib ada	kaku	
 fundamental	mendasar	kaku	
 substansial	besar	kaku	
-diperuntukkan	untuk	kaku	
+diperuntukkan	"untuk warga" sebagai pengganti "diperuntukkan bagi warga"	kaku	sesuaikan juga kata depannya
 teramat	sangat	kaku	
 apabila	kalau, jika	resmi	
-guna	untuk	resmi	
+guna	"untuk" jika menyatakan tujuan	resmi	pertahankan "guna" dalam "daya guna" atau "apa gunanya"
 terdapat	ada	resmi	
 memperoleh	mendapat, dapat	resmi	
-mengonsumsi	makan, minum	resmi	
+mengonsumsi	makan nasi, minum air, memakai listrik	resmi	pilih sesuai objeknya
 memerlukan	butuh, perlu	resmi	
 membutuhkan	butuh, perlu	resmi	
 menggunakan	pakai, memakai	resmi	
@@ -184,4 +184,4 @@ mengapa	kenapa	resmi
 sebagaimana	seperti	resmi	
 menyelenggarakan	mengadakan	resmi	
 melaksanakan	menjalankan	resmi	
-senilai	seharga	resmi	
+senilai	"seharga" jika menyebut harga barang	resmi	pertahankan "senilai" untuk bantuan, kerugian, atau nilai kontrak

@@ -62,6 +62,22 @@ class PolaKalimat(unittest.TestCase):
         self.assertIn("kosong", jenis("Ini bukan soal malas, tapi soal cara memulai."))
         self.assertNotIn("kosong", jenis("Ini bukan payung saya."))
 
+    def test_pola_yang_bergantung_pada_maksud_kalimat(self):
+        for label, tandai, lewatkan in (
+            ("kalke", "Saya mencoba untuk memahami.", "Saya berhenti untuk merokok."),
+            ("kalke", "Banyak orang di luar sana juga bingung.", "Di luar sana hujan."),
+            ("kalke", "Surat itu dikirim oleh kami.", "Surat itu dikirim oleh mereka."),
+            ("kosong", "Beri tahu saya jika ada pertanyaan lain.", "Beri tahu saya kalau paketnya sudah sampai."),
+            ("boros", "Para siswa-siswa berbaris.", "Ada beberapa kupu-kupu."),
+        ):
+            with self.subTest(teks=lewatkan):
+                self.assertIn(label, jenis(tandai))
+                self.assertNotIn(label, jenis(lewatkan))
+
+    def test_cuplikan_menunjuk_ke_pola_yang_perlu_diperiksa(self):
+        teks = "Ia berhenti untuk beristirahat.\nIa mencoba untuk berdiri."
+        self.assertEqual([(b, c) for b, j, c, _ in tinjau(teks) if j == "kalke"], [(2, "mencoba untuk")])
+
     def test_ambang_pengulangan(self):
         self.assertNotIn("ulang", jenis("Selain itu, tiketnya murah."))
         self.assertIn("ulang", jenis("Selain itu, tiketnya murah. Selain itu, tempatnya dekat."))
@@ -103,6 +119,18 @@ class PilihanKata(unittest.TestCase):
 
     def test_daftar_kata_jarang(self):
         self.assertEqual(kata_jarang("Rumahnya dekat pasar dan bangunannya adiluhung."), ["adiluhung"])
+
+    def test_saran_membedakan_makna(self):
+        for teks, petunjuk in (
+            ("AC mengonsumsi listrik.", "memakai listrik"),
+            ("Bantuan senilai Rp2 juta.", "bantuan"),
+            ("Perbedaannya signifikan.", "statistik"),
+            ("Kami ingin mengoptimalkan biaya.", "jika itu tujuannya"),
+        ):
+            with self.subTest(teks=teks):
+                saran = " ".join(s for _, _, _, s in tinjau(teks, ragam="santai"))
+                self.assertIn(petunjuk, saran)
+                self.assertEqual(tinjau(teks, ragam="resmi"), [])
 
 
 class Irama(unittest.TestCase):

@@ -11,20 +11,20 @@ kalke	1	\bberbasis di\b	Pakai "berkantor di", "berpusat di", atau "dari".
 kalke	1	\bmemberikan (?:anda|kamu|kalian|kita)\b	Jadikan pembaca pelakunya: "kamu dapat ...". Atau "memberi kamu ...".
 kalke	1	\bmembuat (?:anda|kamu|kalian)(?:mu)? merasa\b|\bmembuatmu merasa\b	Sebut keadaannya langsung: "jadi lebih tenang".
 kalke	1	\bsehingga (?:anda|kamu|kalian|kita) (?:dapat|bisa|mampu)\b	Kalau maksudnya tujuan, pakai "supaya" atau "biar".
-kalke	1	\b(?:mencoba|mulai|ingin|mau|berhenti) untuk (?=me|ber)	Buang "untuk".
+kalke	1	\b(?:mencoba|mulai|ingin|mau) untuk (?=me|ber)	Coba ringkas "mencoba untuk memahami" menjadi "mencoba memahami". Pertahankan "untuk" jika menyatakan tujuan.
 kalke	1	\bsatu dari (?:yang )?(?:\w+ )?ter(?:baik|besar|enak|penting|murah|cepat|populer)\b	Pakai "salah satu ... ter...".
-kalke	1	\bterdengar (?:akrab|familier|familiar)\b|\b(?:kamu|anda|kalian) tidak sendiri(?:an)?\b	Tiruan "sounds familiar" dan "you're not alone". Sebut kejadiannya, atau "wajar kok".
-kalke	1	\b(?:memegang|mengambil|pegang|ambil) (?:kendali|kontrol) (?:penuh )?(?:atas|terhadap)\b	Pakai "mengatur" atau "mengurus".
+kalke	1	\bterdengar (?:akrab|familier|familiar)\b|\b(?:kamu|anda|kalian) tidak sendiri(?:an)?\b	Kalau ini pembuka iklan, sebut situasi yang dialami pembaca. Pertahankan jika maksudnya mengenali suara atau menemani seseorang.
+kalke	1	\b(?:memegang|mengambil|pegang|ambil) (?:kendali|kontrol) (?:penuh )?(?:atas|terhadap)\b	Untuk keuangan pribadi, coba "mengatur uang". Pertahankan jika membahas wewenang atau kendali kendaraan.
 kalke	1	\bke (?:level|tingkat) (?:berikutnya|selanjutnya|yang lebih tinggi)\b	Sebut apa yang jadi lebih baik.
 kalke	1	\b(?:di|dalam) (?:ujung jari|genggaman)(?:mu| anda)?\b	Sebut yang bisa dilakukan: "bisa dari HP".
 kalke	1	\b(?:membuka|buka|lepaskan|maksimalkan) potensi\b|\bpotensi penuh\b	Sebut hasil yang dimaksud.
 kalke	1	\blebih dari sekadar\b	Sebut apa kelebihannya.
 kalke	1	\b(?:bergabunglah|bergabung|gabung) (?:dengan|bersama) (?:ribuan|jutaan|ratusan)\b	Kalau datanya benar: "sudah dipakai ribuan orang".
-kalke	1	\bdi luar sana\b	Cukup "banyak orang".
+kalke	1	\bbanyak orang di luar sana\b	Cukup "banyak orang" kalau tempatnya tidak penting.
 kalke	1	\bentah (?:itu |anda |kamu |kalian )(?=[^.!?\n]*\batau\b)	Pakai "mau ... atau ...".
 kalke	1	\bterlepas dari apakah\b	Pakai "mau ... atau tidak, ...".
 kalke	1	\b(?:adalah|ini|itu|semuanya) (?:semua )?tentang (?:bagaimana|cara|menemukan|membangun|menciptakan|menjadi)\b	Tiruan "it's all about". Tulis intinya langsung.
-kalke	1	\bdi\w{3,} oleh (?:saya|aku|kami|kita|kamu|anda|dia|ia|mereka)\b	Untuk "saya/kami/kamu", taruh pelakunya di depan kata kerja: "saya buat", "kami kirim". Untuk orang ketiga: "dibuatnya".
+kalke	1	\bdi\w{3,} oleh (?:saya|aku|kami|kita|kamu|anda|kalian)\b	Letakkan pelaku sebelum kata kerja, misalnya "surat itu kami kirim" atau "kue itu saya buat".
 kosong	1	\b(?:di|dalam|pada|memasuki) (?:era|zaman) (?:digital|modern|globalisasi|teknologi|serba|yang serba)\b	Buang. Mulai dari hal yang dibahas.
 kosong	1	\bseiring (?:dengan )?(?:perkembangan|berkembangnya|kemajuan|berjalannya)\b|\bdi tengah (?:pesatnya|gempuran|maraknya|derasnya|hiruk[- ]pikuk)\b	Buang, atau sebut perubahan yang nyata.
 kosong	1	\b(?:sangat|amat) penting\b|\bperan(?:an)? (?:yang )?(?:sangat |cukup )?(?:penting|krusial|vital|besar)\b|\bpentingnya\b	Sebut akibatnya kalau hal itu tidak ada.
@@ -32,7 +32,7 @@ kosong	1	\bpenting untuk (?:dicatat|diingat|diketahui|dipahami|disadari)\b|\b(?:
 kosong	1	\b(?:tidak|tak) (?:dapat|bisa) (?:dipungkiri|disangkal|dimungkiri)\b	Buang.
 kosong	2	\bhal (?:ini|tersebut)\b	Sebut bendanya, sambung dengan "itu" atau "-nya", atau gabungkan kalimatnya.
 kosong	1	\bini (?:menunjukkan|membuktikan|menandakan|mencerminkan|menegaskan) bahwa\b	Tulis simpulannya langsung.
-kosong	1	\bdiharapkan\b	Siapa yang berharap? Sebut rencana atau targetnya, atau buang.
+kosong	1	\bdiharapkan\b	Kalau ini permintaan, sebut tindakan yang diminta. Jika menyatakan harapan, jaga tingkat kepastiannya.
 kosong	1	\b(?:tidak|tak|bukan) (?:hanya|sekadar|cuma|saja)\b[^.!?\n]{2,110}\b(?:tetapi|tapi|melainkan|namun)\b	Kalau tidak ada yang perlu dibantah, tulis keduanya biasa saja: "... dan ...".
 kosong	1	\bbukan(?:lah)?(?: karena| soal| tentang)?\b(?! hanya| sekadar| cuma| saja)[^.!?\n]{2,60}(?:, (?:tapi|tetapi|melainkan)\b|[.] (?:tapi|tetapi|melainkan|kamu|ini|itu|yang)\b)	Pola balik "bukan X, tapi Y". Kalau tidak ada yang mengira X, langsung tulis Y.
 kosong	1	\b(?:di|dalam|pada) (?:artikel|tulisan|video|panduan|pembahasan|konten) (?:ini|kali ini)\b|\bkita (?:akan )?(?:bahas|kupas|ulas) (?:satu per satu|tuntas|bersama)\b|\bsimak (?:selengkapnya|ulasan|penjelasan|artikel|pembahasan)	Kalimat pengumuman. Langsung ke isinya.
@@ -40,12 +40,12 @@ kosong	1	\b(?:tahukah|pernahkah|sudahkah) (?:kamu|anda|kalian)\b|\bbertanya-tany
 kosong	1	\b(?:aman dan nyaman|nyaman dan aman|efektif dan efisien|cepat dan tepat|mudah dan cepat|cepat dan mudah|praktis dan efisien|tepat dan cepat)\b	Pilih satu yang bisa dibuktikan.
 kosong	1	\bsolusi (?:terbaik|tepat|cerdas|inovatif|menyeluruh|lengkap)\b|\bpengalaman (?:yang )?(?:tak terlupakan|luar biasa|berbeda|istimewa)\b|\bberkomitmen untuk\b	Sebut apa yang benar-benar didapat pembaca.
 kosong	1	\blanskap (?:digital|bisnis|industri|teknologi|politik|pendidikan|ekonomi)\b|\bmenavigasi\b|\bmemberdayakan\b|\bsinergi\w*\b|\bholistik\b|\btransformatif\b|\brevolusioner\b	Ganti dengan kata yang menunjuk hal nyata.
-kosong	1	\bsemoga (?:bermanfaat|membantu|informasi|artikel|penjelasan)\b|\btunggu apa lagi\b|\bselamat mencoba\b	Buang. Berhenti di informasi terakhir yang berguna.
-kosong	1	\b(?:pertanyaan (?:yang )?(?:bagus|menarik)|semoga membantu|beri ?tahu saya (?:jika|kalau)|jangan ragu untuk)\b	Sisa percakapan chatbot. Buang.
+kosong	1	\bsemoga (?:bermanfaat|membantu|informasi|artikel|penjelasan)\b|\btunggu apa lagi\b|\bselamat mencoba\b	Jika hanya penutup umum, akhiri tulisan pada informasi terakhir. Dalam pesan pribadi, pertahankan ucapan yang sesuai.
+kosong	1	\b(?:pertanyaan (?:yang )?(?:bagus|menarik)|beri ?tahu saya (?:jika|kalau) (?:anda |kamu )?(?:butuh bantuan lain|ada pertanyaan lain)|jangan ragu untuk)\b	Jika ini basa-basi, langsung ke isi pesan. Pertahankan permintaan atau ajakan yang memang ditujukan kepada pembaca.
 ulang	2	\boleh karena itu\b	Pakai "karena itu", "jadi", atau "makanya".
 ulang	2	\bselain itu\b	Coba buang. Kalau perlu, pakai "juga".
 ulang	3	(?:^|[.!?]["”]?\s+)namun\b	Terlalu sering. Gabungkan dengan "tetapi", atau buang.
-ulang	3	\bdi[a-z]{3,} oleh\b	Banyak "di-... oleh". Jadikan pelakunya subjek, atau buang pelakunya.
+ulang	3	\bdi[a-z]{3,} oleh\b	Coba jadikan pelaku sebagai subjek bila pembaca perlu tahu siapa yang bertindak.
 ulang	3	\btersebut\b	Ganti sebagian dengan "itu" atau "-nya".
 ulang	3	\bmerupakan\b	Pakai kata kerja yang menjelaskan, atau hilangkan.
 boros	1	\badalah (?:merupakan|sebuah|suatu)\b|\bmerupakan (?:sebuah|suatu|adalah)\b	Cukup "adalah", "merupakan", atau tanpa keduanya.
@@ -53,7 +53,7 @@ boros	1	\bmelakukan (?:proses |kegiatan |aktivitas )?(?:pe[a-z]+an|verifikasi|ko
 boros	1	\bdalam rangka\b	Pakai "untuk".
 boros	1	\bdikarenakan\b|\bdisebabkan (?:karena|oleh karena)\b	Pakai "karena".
 boros	1	\bagar supaya\b|\bdemi untuk\b|\bseperti (?:misalnya|contohnya)\b|\bsangat [a-z]+ sekali\b	Pilih salah satu.
-boros	1	\b(?:para|banyak|berbagai|beberapa|semua|sejumlah|seluruh|sebagian besar) ([a-z]{3,})-\1\b	Jamaknya dobel. Pilih salah satu.
+boros	1	\b(?:para|banyak|berbagai|beberapa|semua|sejumlah|seluruh|sebagian besar) (?!(?:kupu|kura|laba|ubur|kunang|lumba|cumi|biri|kuda|paru|oleh|laki|anak|orang|ibu|bapak|undang|mata|gula|langit|layang|siku|sapu|pura|gado|agar|otak|kisi|cita|rambu|bayang)-)([a-z]{3,})-\1\b	Jika pengulangan hanya menandai jamak, cukup "para siswa" atau "siswa-siswa".
 boros	1	\b(?:meski|meskipun|walau|walaupun)\b[^.!?\n]{3,90}, (?:namun|tetapi|tapi)\b	Penghubungnya dobel. Buang "namun" atau "tetapi".
 boros	1	\b(?:jika|kalau|apabila|bila)\b[^.!?\n]{3,90}, maka\b	Buang "maka".
 boros	1	\bmenurut [^,.!?\n]{2,50} (?:mengatakan|menyatakan)\b	Pilih "menurut" atau "mengatakan".
